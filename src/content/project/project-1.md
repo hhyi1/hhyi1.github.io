@@ -12,7 +12,7 @@ Opening paragraph explaining the problem, context, and approach.
 
 ### What shipped
 
-- Key deliverable one
+- Key deliverable 1
 - Key deliverable two
 - Key deliverable three
 
