@@ -36,20 +36,20 @@
 	:root[data-theme="light"] {
 		color-scheme: light;
 		/* hsl-channel format — see tailwind.config.ts color mapping */
-		--theme-bg: 0deg 0% 95%;            /* #f2f2f2 */
+		--theme-bg: 0deg 0% 96%;            /* #f5 */
 		--theme-text: 0deg 0% 4%;          /* #0a0a0a */
 		--theme-text-muted: 0deg 0% 38%;    /* #616161 */
-		--theme-accent: 76deg 73% 62%;        /* #bee557 */
+		--theme-accent: 80deg 62% 44%;        /* #bee557/56741b */
 		--theme-accent-2: 0deg 0% 4%;      /* same as ink */
-		--theme-link: 76deg 58% 30%;          /* same as accent */
-		--theme-quote: 76deg 58% 30%;         /* same as accent */
+		--theme-link: 80deg 62% 28%;          /* same as accent */
+		--theme-quote: 80deg 62% 28%;         /* same as accent */
 
 		/* Concrete-color palette tokens (see file header for rationale) */
 		--paper: #ffffff;
 		--hairline: #d9d9d9;
 		--faint: #a3a3a3;
-		--accent-soft: rgba(190, 229, 87, 0.24);
-		--accent-soft-strong: rgba(190, 229, 87, 0.42);
+		--accent-soft: rgba(135, 182, 43, 0.16);
+		--accent-soft-strong: rgba(135, 182, 43, 0.30);
 
 		/* Callout accents — hues spread for distinguishability, kept muted for the theme */
 		--aside-note: 212deg 20% 46%;       /* dusty blue */
@@ -61,19 +61,19 @@
 
 	:root[data-theme="dark"] {
 		color-scheme: dark;
-		--theme-bg: 0deg 0% 12%;              /* #131110 */
-		--theme-text: 0deg 0% 95%;          /* #f2f2f2 */
+		--theme-bg: 0deg 0% 12%;              /* #1e1e1e */
+		--theme-text: 0deg 0% 96%;          /* #f5 */
 		--theme-text-muted: 0deg 0% 68%;    /* #adadad */
-		--theme-accent: 77deg 74% 57%;        /* #b5e241 */
-		--theme-accent-2: 0deg 0% 95%;      /* same as ink */
-		--theme-link: 77deg 74% 57%;          /* same as accent */
-		--theme-quote: 77deg 74% 57%;         /* same as accent */
+		--theme-accent: 80deg 68% 54%;        /* #a0d43b */
+		--theme-accent-2: 0deg 0% 96%;      /* same as ink */
+		--theme-link: 80deg 68% 54%;          /* same as accent */
+		--theme-quote: 80deg 68% 54%;         /* same as accent */
 
 		--paper: #262626;
 		--hairline: #333333;
 		--faint: #525252;
-		--accent-soft: rgba(181, 226, 65, 0.14);
-		--accent-soft-strong: rgba(181, 226, 65, 0.26);
+		--accent-soft: rgba(160, 212, 59, 0.14);
+		--accent-soft-strong: rgba(160, 212, 59, 0.26);
 
 		--aside-note: 212deg 28% 68%;       /* dusty blue */
 		--aside-tip: 96deg 30% 62%;         /* green */
