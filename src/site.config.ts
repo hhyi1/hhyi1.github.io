@@ -56,10 +56,6 @@ export const menuLinks: { path: string; title: string }[] = [
 		path: "/showcase/",
 		title: "Showcase",
 	},
-	{
-		path: "/about/",
-		title: "About",
-	},
 ];
 
 export const expressiveCodeOptions: AstroExpressiveCodeOptions = {
