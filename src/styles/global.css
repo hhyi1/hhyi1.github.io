@@ -36,10 +36,10 @@
 	:root[data-theme="light"] {
 		color-scheme: light;
 		/* hsl-channel format — see tailwind.config.ts color mapping */
-		--theme-bg: 0deg, 0%, 95%;            /* #f2f2f2 */
-		--theme-text: 0deg, 0%, 4%;          /* #0a0a0a */
+		--theme-bg: 0deg 0% 95%;            /* #f2f2f2 */
+		--theme-text: 0deg 0% 4%;          /* #0a0a0a */
 		--theme-text-muted: 25deg 14% 26%;    /* #4a4239 */
-		--theme-accent: 76deg, 74%, 62%        /* #bee557 */
+		--theme-accent: 76deg 74% 62%        /* #bee557 */
 		--theme-accent-2: 28deg 16% 13%;      /* same as ink */
 		--theme-link: 17deg 60% 34%;          /* same as accent */
 		--theme-quote: 17deg 60% 34%;         /* same as accent */
@@ -61,10 +61,10 @@
 
 	:root[data-theme="dark"] {
 		color-scheme: dark;
-		--theme-bg: 0deg, 0%, 12%;              /* #131110 */
-		--theme-text: 42deg 35% 92%;          /* #f4f0e3 */
+		--theme-bg: 0deg 0% 12%;              /* #131110 */
+		--theme-text: 0deg 0% 95%;          /* #f2f2f2 */
 		--theme-text-muted: 36deg 18% 73%;    /* #c8c1ae */
-		--theme-accent: 30deg 49% 59%;        /* #c89761 */
+		--theme-accent: 77deg 74% 57%;        /* #b5e241 */
 		--theme-accent-2: 42deg 35% 92%;      /* same as ink */
 		--theme-link: 30deg 49% 59%;          /* same as accent */
 		--theme-quote: 30deg 49% 59%;         /* same as accent */
