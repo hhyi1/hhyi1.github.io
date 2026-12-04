@@ -36,12 +36,22 @@ const post = defineCollection({
 		}),
 });
 
-const page = defineCollection({
-	loader: glob({ pattern: "**/*.md", base: "./src/content/page" }),
-	schema: z.object({
-		title: z.string().max(120),
-		description: z.string().max(160).optional(),
-	}),
+const project = defineCollection({
+  loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/project" }),
+  schema: z.object({
+    title: z.string().max(120),
+    description: z.string().min(10).max(160),
+    role: z.string(),
+    date: z
+      .string()
+      .or(z.date())
+      .transform((val) => new Date(val)),
+    stack: z.array(z.string()),
+    badge: z.string().optional(),
+    liveUrl: z.url().optional(),
+    sourceUrl: z.url().optional(),
+    draft: z.boolean().default(false),
+  }),
 });
 
-export const collections = { post, page };
+export const collections = { post, project };
