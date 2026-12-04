@@ -1,10 +1,12 @@
 ---
-import { showcase } from "@/data/showcase";
+import { getCollection } from "astro:content";
 import PageLayout from "@/layouts/Base.astro";
-import { absoluteUrl } from "@/utils/path";
+import { absoluteUrl, withBase } from "@/utils/path";
 import { Schema } from "astro-seo-schema";
 
 const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
+const projects = (await getCollection("project", ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
 <PageLayout meta={{ title: "Showcase" }}>
@@ -36,16 +38,16 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 		</p>
 		<ul class="work-list">
 			{
-				showcase.map((item) => (
+				projects.map((project) => (
 					<li>
-						<a href={item.href} rel="noreferrer" target="_blank">
-							<div class="head">
-								<span class="name">{item.name}</span>
-								<span class="stack">{item.stack}</span>
-								{item.badge && <span class="badge">{item.badge}</span>}
-							</div>
-							<p>{item.desc}</p>
-						</a>
+						<a href={withBase(`/showcase/${project.id}/`)}>
+            <div class="head">
+              <span class="name">{project.data.title}</span>
+              <span class="stack">{project.data.stack.join(" · ")}</span>
+              {project.data.badge && <span class="badge">{project.data.badge}</span>}
+            </div>
+            <p>{project.data.description}</p>
+          </a>
 					</li>
 				))
 			}
