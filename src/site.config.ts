@@ -2,7 +2,7 @@ import type { SiteConfig } from "@/types";
 import type { AstroExpressiveCodeOptions } from "astro-expressive-code";
 
 export const siteConfig: SiteConfig = {
-	author: "Your Name",
+	author: "Hannah Yi",
 	date: {
 		locale: "en-US",
 		options: {
@@ -12,14 +12,14 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	description:
-		"A minimal personal blog & writing space, built with Astro. Notes on whatever I happen to be thinking about — usually some mix of code, design, and the occasional half-formed idea. Replace this paragraph in src/site.config.ts to make the site your own.",
+		"I am a recent Information Technology graduate from the University of Washington. I translate complex technical and compliance requirements into clear project plans, accurate documentation and usuable experiences. Using agile and design thinking I partner with engineering and business teams to manage risk and evaluate practical AI workflows.",
 	lang: "en-US",
 	ogLocale: "en_US",
 	sortPostsByUpdatedDate: false,
-	title: "Astro Sienna",
+	title: "Hannah Yi",
 	hideThemeCredit: false,
 	profile: {
-		name: "John Doe",
+		name: "Hannah Yi",
 		email: "john@example.com",
 		github: "https://github.com/example",
 		linkedin: "https://www.linkedin.com/in/example/",
