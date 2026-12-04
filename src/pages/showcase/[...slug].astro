@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "@/layouts/Base.astro";
-import { withBase } from "@/utils/url";
+import { withBase } from "@/utils/path";
 
 export async function getStaticPaths() {
   const projects = await getCollection("project", ({ data }) => !data.draft);
