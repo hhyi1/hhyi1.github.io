@@ -38,18 +38,18 @@
 		/* hsl-channel format — see tailwind.config.ts color mapping */
 		--theme-bg: 0deg 0% 95%;            /* #f2f2f2 */
 		--theme-text: 0deg 0% 4%;          /* #0a0a0a */
-		--theme-text-muted: 25deg 14% 26%;    /* #4a4239 */
-		--theme-accent: 76deg 74% 62%        /* #bee557 */
-		--theme-accent-2: 28deg 16% 13%;      /* same as ink */
-		--theme-link: 17deg 60% 34%;          /* same as accent */
-		--theme-quote: 17deg 60% 34%;         /* same as accent */
+		--theme-text-muted: 0deg 0% 38%;    /* #616161 */
+		--theme-accent: 76deg 73% 62%;        /* #bee557 */
+		--theme-accent-2: 0deg 0% 4%;      /* same as ink */
+		--theme-link: 76deg 58% 30%;          /* same as accent */
+		--theme-quote: 76deg 58% 30%;         /* same as accent */
 
 		/* Concrete-color palette tokens (see file header for rationale) */
-		--paper: #fbf6ec;
-		--hairline: #d9cfb9;
-		--faint: #b8ad9b;
-		--accent-soft: rgba(138, 68, 35, 0.1);
-		--accent-soft-strong: rgba(138, 68, 35, 0.18);
+		--paper: #ffffff;
+		--hairline: #d9d9d9;
+		--faint: #a3a3a3;
+		--accent-soft: rgba(190, 229, 87, 0.24);
+		--accent-soft-strong: rgba(190, 229, 87, 0.42);
 
 		/* Callout accents — hues spread for distinguishability, kept muted for the theme */
 		--aside-note: 212deg 20% 46%;       /* dusty blue */
@@ -63,17 +63,17 @@
 		color-scheme: dark;
 		--theme-bg: 0deg 0% 12%;              /* #131110 */
 		--theme-text: 0deg 0% 95%;          /* #f2f2f2 */
-		--theme-text-muted: 36deg 18% 73%;    /* #c8c1ae */
+		--theme-text-muted: 0deg 0% 68%;    /* #adadad */
 		--theme-accent: 77deg 74% 57%;        /* #b5e241 */
-		--theme-accent-2: 42deg 35% 92%;      /* same as ink */
-		--theme-link: 30deg 49% 59%;          /* same as accent */
-		--theme-quote: 30deg 49% 59%;         /* same as accent */
+		--theme-accent-2: 0deg 0% 95%;      /* same as ink */
+		--theme-link: 77deg 74% 57%;          /* same as accent */
+		--theme-quote: 77deg 74% 57%;         /* same as accent */
 
-		--paper: #1a1715;
-		--hairline: #2a2622;
-		--faint: #4f4a42;
-		--accent-soft: rgba(200, 151, 97, 0.12);
-		--accent-soft-strong: rgba(200, 151, 97, 0.22);
+		--paper: #262626;
+		--hairline: #333333;
+		--faint: #525252;
+		--accent-soft: rgba(181, 226, 65, 0.14);
+		--accent-soft-strong: rgba(181, 226, 65, 0.26);
 
 		--aside-note: 212deg 28% 68%;       /* dusty blue */
 		--aside-tip: 96deg 30% 62%;         /* green */
