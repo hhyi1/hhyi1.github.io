@@ -2,13 +2,15 @@
 import ExternalIcon from "@/components/blog/ExternalIcon.astro";
 import PostList from "@/components/blog/PostList.astro";
 import { getAllPosts, getPostHref, getPostSortDate, sortMDByDate } from "@/data/post";
-import { showcase } from "@/data/showcase";
+import { getCollection } from "astro:content";
 import PageLayout from "@/layouts/Base.astro";
 import { siteConfig } from "@/site-config";
 import { formatRailDate, formatStampDate } from "@/utils/date";
 import { absoluteUrl, withBase } from "@/utils/path";
 import { Schema } from "astro-seo-schema";
 
+const projects = (await getCollection("project", ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const allPosts = await getAllPosts();
 const allPostsByDate = sortMDByDate(allPosts);
 const TIMELINE_LIMIT = 5;
@@ -37,13 +39,13 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 				{
 					"@type": "ListItem",
 					position: 2,
-					name: "About",
-					item: siteUrl("/about"),
+					name: "Projects",
+					item: siteUrl("/showcase"),
 				},
 				{
 					"@type": "ListItem",
 					position: 3,
-					name: "Posts",
+					name: "Notes",
 					item: siteUrl("/posts"),
 				},
 			],
@@ -109,25 +111,26 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 
 			<div class="archive-link" style={`--i: ${rest.length + 1}`}>
 				<a data-astro-prefetch href={withBase("/posts/")}
-					>View all {archiveCount} posts →</a
+					>View all {archiveCount} notes →</a
 				>
 			</div>
 		</div>
 	</section>
 
-	{showcase.length > 0 && (
+	{projects.length > 0 && (
 		<section class="work" aria-labelledby="work-label">
 			<div class="section-label" id="work-label">Showcase</div>
 			<ul class="work-list">
-				{showcase.map((item, idx) => (
-					<li style={`--i: ${idx + 1}`}>
-						<a href={item.href} rel="noreferrer" target="_blank">
-							<div class="head">
-								<span class="name">{item.name}</span>
-								<span class="stack">{item.stack}</span>
-								{item.badge && <span class="badge">{item.badge}</span>}
-							</div>
-							<p>{item.desc}</p>
+			{
+        projects.map((project) => (
+          <li>
+            <a href={withBase(`/showcase/${project.id}/`)}>
+              <div class="head">
+                <span class="name">{project.data.title}</span>
+                <span class="stack">{project.data.stack.join(" · ")}</span>
+                {project.data.badge && <span class="badge">{project.data.badge}</span>}
+              </div>
+              <p>{project.data.description}</p>
 						</a>
 					</li>
 				))}
