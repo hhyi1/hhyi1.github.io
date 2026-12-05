@@ -20,6 +20,9 @@ const formattedDate = project.data.date.toLocaleDateString("en-US", {
   year: "numeric",
   timeZone: "UTC",
 });
+
+const toTagSlug = (tag: string) =>
+  tag.toLowerCase().trim().replace(/\s+/g, "-");
 ---
 
 <BaseLayout meta={{ title: project.data.title, description: project.data.description }}>
@@ -36,8 +39,15 @@ const formattedDate = project.data.date.toLocaleDateString("en-US", {
           <span><span class="meta-label">Role —</span> {project.data.role}</span>
           <span><span class="meta-label">Date —</span> {formattedDate}</span>
         </div>
-        <div class="meta-stack">
-          <span class="meta-label">Stack —</span> {project.data.stack.join(", ")}
+          <div class="meta-stack">
+            <span class="meta-label">Stack —</span>{" "}
+            {project.data.stack.map((item, i) => (
+              <>
+                <a class="stack-tag" href={withBase(`/tags/${toTagSlug(item)}/`)}>
+                #{item}
+              </a>{i < project.data.stack.length - 1 ? " " : ""}
+            </>
+          ))}
         </div>
       </div>
     </header>
@@ -183,6 +193,16 @@ const formattedDate = project.data.date.toLocaleDateString("en-US", {
 
   .btn-secondary:hover {
     border-color: hsl(var(--theme-text));
+  }
+
+  .stack-tag {
+    color: hsl(var(--theme-text));
+    text-decoration: none;
+  }
+
+  .stack-tag:hover {
+    color: hsl(var(--theme-accent));
+    text-decoration: underline;
   }
 
   .fade-up {
