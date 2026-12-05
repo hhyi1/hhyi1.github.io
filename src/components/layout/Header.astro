@@ -71,7 +71,7 @@ const isActive = (path: string) => {
 
   .brand {
     font-weight: 600;
-    font-size: 0.95rem;
+    font-size: clamp(0.9375rem, 1.5vw, 1rem);
     color: hsl(var(--theme-text));
     text-decoration: none;
     letter-spacing: -0.01em;
@@ -87,7 +87,7 @@ const isActive = (path: string) => {
     display: flex;
     align-items: center;
     gap: 0.4rem;
-    font-size: 0.875rem;
+    font-size: clamp(0.875rem, 1.4vw, 1rem);
   }
 
   .nav a {
@@ -95,6 +95,7 @@ const isActive = (path: string) => {
     text-decoration: none;
     text-transform: lowercase;
     transition: color 0.15s ease;
+    font-size: inherit;
   }
 
   .nav a:hover,
