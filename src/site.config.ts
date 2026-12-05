@@ -20,13 +20,13 @@ export const siteConfig: SiteConfig = {
 	hideThemeCredit: false,
 	profile: {
 		name: "Hannah Yi",
-		email: "john@example.com",
-		github: "https://github.com/example",
-		linkedin: "https://www.linkedin.com/in/example/",
-		jobTitle: "Software Engineer",
+		email: "itshannahyi@gmail.com",
+		github: "https://github.com/hhyi1",
+		linkedin: "https://www.linkedin.com/in/hhyi/",
+		jobTitle: "Project Manager",
 		employer: "Example Inc.",
 		employerUrl: "https://example.com",
-		alumni: "Example University",
+		alumni: "University of Washington",
 		avatar: "/avatar.png",
 	},
 	// Uncomment & fill in to enable Giscus comments on every post.
