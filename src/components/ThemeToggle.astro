@@ -4,16 +4,19 @@
 
 <style is:global>
 	.theme-toggle {
-		display: inline-block;
-		padding: 6px 12px;
-		border-radius: 999px;
+		display: inline-flex;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+		padding: 0;
+		border-radius: 50%;
 		background: var(--accent-soft);
 		color: hsl(var(--theme-text-muted));
 		border: 1px solid transparent;
 		font-family: var(--font-sans);
 		font-size: 12px;
 		font-weight: 500;
-		line-height: 1.4;
+		line-height: 1;
 		cursor: pointer;
 		transition: background 0.2s ease, color 0.2s ease;
 	}
