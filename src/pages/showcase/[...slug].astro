@@ -125,7 +125,7 @@ const formattedDate = project.data.date.toLocaleDateString("en-US", {
 
   .project-body :global(h2),
   .project-body :global(h3) {
-    font-size: font-size: clamp(0.9rem, 1.3vw, 0.975rem);
+    font-size: clamp(0.9rem, 1.3vw, 0.975rem);
     font-weight: 600;
     margin: 2rem 0 0.75rem;
   }
@@ -137,6 +137,10 @@ const formattedDate = project.data.date.toLocaleDateString("en-US", {
 
   .project-body :global(li) {
     margin-bottom: 0.5rem;
+  }
+
+  .project-body :global(li::marker) {
+    color: hsl(var(--theme-accent));
   }
 
   .project-actions {
