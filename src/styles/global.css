@@ -36,7 +36,7 @@
 	:root[data-theme="light"] {
 		color-scheme: light;
 		/* hsl-channel format — see tailwind.config.ts color mapping */
-		--theme-bg: 0deg 0% 96%;            /* #f5 */
+		--theme-bg: 45deg 20% 96%;            /* #f5 */
 		--theme-text: 0deg 0% 4%;          /* #0a0a0a */
 		--theme-text-muted: 0deg 0% 38%;    /* #616161 */
 		--theme-accent: 80deg 62% 44%;        /* #bee557/56741b */
