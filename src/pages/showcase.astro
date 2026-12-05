@@ -9,7 +9,7 @@ const projects = (await getCollection("project", ({ data }) => !data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
-<PageLayout meta={{ title: "Showcase" }}>
+<PageLayout meta={{ title: "Projects" }}>
 	<Schema
 		slot="head"
 		item={{
