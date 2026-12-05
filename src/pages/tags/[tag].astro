@@ -1,47 +1,78 @@
 ---
-import type { CollectionEntry } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import PostList from "@/components/blog/PostList.astro";
-import { getAllPosts, getPostsByTag, getUniqueTags, sortMDByDate } from "@/data/post";
+import { getAllPosts, sortMDByDate } from "@/data/post";
 import PageLayout from "@/layouts/Base.astro";
 import { withBase } from "@/utils/path";
 import type { GetStaticPaths } from "astro";
 
 export const getStaticPaths = (async () => {
-	const posts = sortMDByDate(await getAllPosts());
-	return getUniqueTags(posts).map((tag) => ({
-		params: { tag },
-		props: { posts: getPostsByTag(posts, tag), tag },
-	}));
+  const posts = sortMDByDate(await getAllPosts());
+  const projects = (await getCollection("project")).sort(
+    (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+  );
+
+  const toTagSlug = (tag: string) =>
+    tag.toLowerCase().trim().replace(/\s+/g, "-");
+
+  const uniqueTags = new Set<string>([
+    ...posts.flatMap((p) => (p.data.tags ?? []).map(toTagSlug)),
+    ...projects.flatMap((p) => (p.data.stack ?? []).map(toTagSlug)),
+  ]);
+
+  return [...uniqueTags].map((tag) => ({
+    params: { tag },
+    props: {
+      tag,
+      posts: posts.filter((p) => (p.data.tags ?? []).some((t) => toTagSlug(t) === tag)),
+      projects: projects.filter((p) => (p.data.stack ?? []).some((s) => toTagSlug(s) === tag)),
+    },
+  }));
 }) satisfies GetStaticPaths;
 
 interface Props {
-	tag: string;
-	posts: CollectionEntry<"post">[];
+  tag: string;
+  posts: CollectionEntry<"post">[];
+  projects: CollectionEntry<"project">[];
 }
 
-const { posts, tag } = Astro.props;
-const count = posts.length;
+const { posts, projects, tag } = Astro.props;
+const count = posts.length + projects.length;
 
 const meta = {
-	description: `Every post tagged “${tag}”.`,
-	title: `Posts tagged #${tag}`,
+  description: `Every post and project tagged “${tag}”.`,
+  title: `Tagged #${tag}`,
 };
 ---
 
 <PageLayout meta={meta}>
-	<section class="tag-archive" aria-labelledby="tag-label">
-		<nav class="crumbs" aria-label="Breadcrumb">
-			<a data-astro-prefetch href={withBase("/tags/")}>Tags</a>
-			<span class="sep" aria-hidden="true">/</span>
-			<span class="current" aria-current="page">#{tag}</span>
-		</nav>
-		<div class="section-label" id="tag-label">
-			#{tag} · {count} {count === 1 ? "post" : "posts"}
-		</div>
-		<div class="timeline">
-			<PostList posts={posts} />
-		</div>
-	</section>
+  <section class="tag-archive" aria-labelledby="tag-label">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a data-astro-prefetch href={withBase("/tags/")}>Tags</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span class="current" aria-current="page">#{tag}</span>
+    </nav>
+    <div class="section-label" id="tag-label">
+      #{tag} · {count} {count === 1 ? "item" : "items"}
+    </div>
+
+    {projects.length > 0 && (
+      <ul class="project-tag-list">
+        {projects.map((project) => (
+          <li>
+            <a href={withBase(`/showcase/${project.id}/`)}>{project.data.title}</a>
+            <span class="kind">project</span>
+          </li>
+        ))}
+      </ul>
+    )}
+
+    {posts.length > 0 && (
+      <div class="timeline">
+        <PostList posts={posts} />
+      </div>
+    )}
+  </section>
 </PageLayout>
 
 <style>
@@ -77,6 +108,37 @@ const meta = {
 		color: var(--faint);
 		margin: 0 8px;
 	}
+
+  .project-tag-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .project-tag-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .project-tag-list a {
+    color: hsl(var(--theme-text));
+    text-decoration: none;
+  }
+
+  .project-tag-list a:hover {
+    color: hsl(var(--theme-accent));
+    text-decoration: underline;
+  }
+
+  .project-tag-list .kind {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: hsl(var(--theme-text-muted));
+  }
 
 	@media (max-width: 420px) {
 		.tag-archive {
