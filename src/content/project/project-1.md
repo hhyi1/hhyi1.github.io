@@ -15,5 +15,6 @@ Opening paragraph explaining the problem, context, and approach.
 - Key deliverable 1
 - Key deliverable two
 - Key deliverable three
-
+- bullet
+  
 **Result:** concise outcome and impact.
