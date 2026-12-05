@@ -50,11 +50,11 @@ export const menuLinks: { path: string; title: string }[] = [
 	},
 	{
 		path: "/posts/",
-		title: "Posts",
+		title: "Notes",
 	},
 	{
 		path: "/showcase/",
-		title: "Showcase",
+		title: "Projects",
 	},
 ];
 
