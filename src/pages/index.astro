@@ -69,10 +69,8 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 			{profile?.email && (
 				<>
 					<a href={`mailto:${profile.email}`}>Email</a>
-					<span class="sep">·</span>
 				</>
 			)}
-			<a href={withBase("/rss.xml")}>RSS</a>
 		</div>
 	</section>
 
