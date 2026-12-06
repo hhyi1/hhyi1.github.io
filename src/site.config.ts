@@ -12,7 +12,7 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	description:
-		"I am a University of Washington Informatics graduate connecting how products are built, measured and audited. Combining agile delivery, UX, data analytics and GRC I translate complex technical and compliance requirements into clear roadmaps and usable experiences. Partnering with engineering and business teams I manage risk while shipping data backed products and practical AI workflows.",
+		"Connecting how products are built, measured and audited. I am a University of Washington Informatics graduate turning technical, data and compliance complexity into clear roadmaps, usable experiences and practical AI workflows.",
 	lang: "en-US",
 	ogLocale: "en_US",
 	sortPostsByUpdatedDate: false,
