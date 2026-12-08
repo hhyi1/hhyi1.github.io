@@ -39,10 +39,11 @@ Audited mobile and desktop responsiveness and ran visual QA against final mockup
 
 ### 6. Product Launch
 Deployed the live site for U District customers.
-[See website](https://webimpactuw.github.io/poke-bay/)
-![Poke small business flyer](./_assets/poke-flyer.png)
 
 ## Results
 
 - **32% increase in Google reviews** post launch.
 - **Shipped on schedule** from initial discovery through live production release.
+
+[See website](https://webimpactuw.github.io/poke-bay/)
+![Poke small business flyer](./_assets/poke-flyer.png)
