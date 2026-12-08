@@ -1,5 +1,5 @@
 ---
-title: "32% more Google reviews from a local website launch"
+title: 🌊"32% more Google reviews from a local website launch"
 description: "Led Web Impact UI/UX design for Poke Bay in Seattle's U District, shipping a responsive site in two months."
 role: "UI/UX Designer"
 date: 2024-05-01
