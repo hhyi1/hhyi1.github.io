@@ -855,3 +855,16 @@ ul.work-list a:focus-visible {
     width: 100%;
   }
 }
+
+.post-article video {
+  width: 60%;
+  height: auto;
+  display: block;
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .post-article video {
+    width: 100%;
+  }
+}
