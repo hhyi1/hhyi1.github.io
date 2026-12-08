@@ -58,7 +58,7 @@ Leading a 5-member engineering team inside volatile Pre-GA environment meant man
 ### 2. Shipped Architecture & Scoring
 1. **Azure Data Factory**: automated ingestion, document normalization, and scalable chunking across 400+ pages of EU DORA and UK SS6/24 PDFs.
 2. **Azure AI Foundry**: obligation extraction and structured reasoning.
-3. **Azure AI Search**: semantic/ontology mapping, multi-signal scoring, and gap reporting.
+3. **Azure AI Search**: semantic/ontology mapping, multi-signal scoring, gap reporting.
 4. **Copilot Studio**: conversational interface and remediation task generation.
 
 <!-- Visual: 4-stage Azure pipeline diagram showing automated ADF chunking into the human review queue -->
@@ -72,34 +72,34 @@ Semantic similarity does not prove legal entailment—two clauses can score high
 2. **Risk Score:** Degree of uncovered regulatory obligation.
 3. **Priority Score = *f*(Risk, Confidence):** Review order.
 
-Confidence **only** sorts the human queue so clear matches clear fast and ambiguous ones get time; it never auto-approves compliance. Every requirement holds one state: `covered`, `partially covered` (named delta), `not covered` (assigned owner), or `not determined` (queued). Unmapped or weak clauses stay visibly flagged rather than silently dropped.
+Confidence **only** sorts the human queue so clear matches clear fast and ambiguous ones get time; it never auto-approves compliance. Every requirement holds one state: `covered`, `partially covered` (delta), `not covered` (assigned owner) or `not determined` (queued). Unmapped or weak clauses stay visibly flagged rather than dropped.
 
 **Practitioner validation → scoped v2 UX specs:**
-Usability testing against three research questions (unassisted prompting, JSON readability, and score utility) exposed concrete workflow gaps that shaped our prioritized next-release design specs:
+Usability testing against three research questions (unassisted prompting, JSON readability, score utility) exposed concrete workflow gaps that shaped prioritized next design specs:
 
 <!-- Visual: User Testing & Validation matrix mapping findings to planned v2 UX specifications -->
 
 | Testing Finding | Planned Design Spec (v2) |
 | --- | --- |
-| **Chat is learnable:** Users triggered runs within their first messages, though initial phrasing caused hesitation. | **Starter prompts** to remove cold-start onboarding friction. |
-| **Extraction trusted over mapping**—and beat manual baselines. | **Reverse lookup** (internal standard → regulations view) for control owners. |
-| **Reviewers skip straight to gaps** (*"What's the gap?"* not *"Show the mapping"*). | **Aggregate score distributions** across full runs and **run diffing** to surface changes between cycles. |
+| **Chat is learnable:** Users triggered runs within their first messages though phrasing caused hesitation. | **Starter prompts** to remove cold start onboarding friction. |
+| **Extraction trusted over mapping** and beat manual baselines. | **Reverse lookup** (internal standard → regulations view) for control owners. |
+| **Reviewers skip straight to gaps** (*"What's the gap?"* not *"Show the mapping"*). | **Aggregate score distributions** across full runs and run diffing to surface changes between cycles. |
 
 ### 3. Production Hardening Spec
 
-Post-capstone, I documented the four structural controls required to move from a working prototype to an audit-defensible production system:
+After our demo feedback session, engineers and I documented the four structural controls required to move from a working prototype to an audit defensible production system:
 
-- **Extraction completeness controls:** A wrong mapping gets queued and caught; an obligation never extracted is invisible to every downstream check. Every article and paragraph must reconcile to an obligation unit or an explicit, reviewed "no obligation" disposition, versioned so rulebook amendments invalidate stale determinations.
-- **Temporal fail-closed logic:** Every evidence artifact carries a validity window (days for config exports; annual cycles for policies). Expiry automatically downgrades status to `not determined (evidence stale)` rather than letting dashboards stay green behind ignored alerts.
-- **Four-type obligation taxonomy:** Technical controls cover only one slice of supervisory law. Obligations split into **Control** (encryption, logging), **Process/Organizational** (playbook exercises, governance reviews), **Conduct/Cooperation** (UK Fundamental Rule 6 openness), and **Contractual** (DORA Art. 30 and Nth-party clauses)—each routing to its proper owner and proof type.
-- **Cross-regime reuse & reflexive auditability:** One internal control maps simultaneously to EU DORA and UK SS6/24 with a divergence report exposing intentional rulebook differences. Output stays strictly pre-decisional (humans own external assertions), while tamper-evident logs record model versions, prompts, and reviewer sign-offs so the tool can survive its own audit.
+- **Extraction completeness controls:** A wrong mapping gets queued and caught, an obligation never extracted is invisible to every downstream check. Every article and paragraph must reconcile to an obligation unit or explicit, reviewed "no obligation" disposition, versioned so rulebook amendments invalidate stale determinations.
+- **Temporal fail-closed logic:** Every evidence artifact carries a validity window (days for config exports, annual for policies). Expiry automatically downgrades status to `not determined (evidence stale)` rather than letting dashboards stay green behind ignored alerts.
+- **Four-type obligation taxonomy:** Technical controls cover only one slice of supervisory law. Obligations split into **Control** (encryption, logging), **Process/Organizational** (playbook exercises, governance reviews), **Conduct/Cooperation** (UK Fundamental Rule 6 openness) and **Contractual** (DORA Art. 30 and nth party clauses) each routing to its proper owner and proof type.
+- **Cross-regime reuse & reflexive auditability:** One internal control maps simultaneously to EU DORA and UK SS6/24 with a divergence report exposing intentional rulebook differences. Output stays strictly predecisional (humans own external assertions) while tamper evident logs record model versions, prompts, reviewer signoffs so the tool can survive its own audit.
 
 ## Results & Impact
 
-- **Workflow compression:** Automated first-pass gap assessment across **400+ pages** of EU DORA and UK SS6/24 at **90% requirement-to-control mapping coverage** (with unmatched/ambiguous clauses explicitly surfaced as gaps or `not determined`), projecting a drop from **1–2 weeks of manual review to hours**.
-- **Executive & peer validation:** Presented as team lead to **50+ Microsoft cybersecurity and AI professionals**. Stakeholders confirmed the tool shifts effort from *processing* regulations to *interpreting* them and requested extending it to additional internal control domains.
-- **Real-world timeline proof:** Weeks after capstone wrap (July 10, 2026), HM Treasury designated four hyperscalers under the UK CTP regime—triggering the exact 90-day self-assessment clock this system was engineered to absorb.
-- **Pilot bar defined:** Replaced arbitrary accuracy targets with a gated shadow-run pilot against a completed historical review cycle requiring **zero map-miss rate** (every historical finding must have been extracted and not falsely marked covered) and Second Line methodology sign-off.
+- **Workflow compression:** Automated first pass gap assessment across **400+ pages** of EU DORA and UK SS6/24 at **90% requirement-to-control mapping coverage** (with unmatched/ambiguous clauses explicitly surfaced as gaps or `not determined`), projecting a drop from **1–2 weeks of manual review to hours**.
+- **Executive & peer validation:** Presented as team lead to **50+ Microsoft cybersecurity and AI professionals**. Stakeholders confirmed the tool shifts effort from *processing* regulations to *interpreting* and requested extending it to additional internal control domains.
+- **Real world timeline proof:** Weeks after project (July 10 2026) HM Treasury designated four hyperscalers under the UK CTP regime triggering exact 90 day self assessment clock this system was engineered to absorb.
+- **Pilot bar defined:** Replaced arbitrary accuracy targets with a gated shadow run pilot against a completed historical review cycle requiring **zero map miss rate** (every historical finding must have been extracted and not falsely marked covered) and Second Line methodology signoff.
 
 ## Takeaways & Next Steps
 
@@ -107,15 +107,15 @@ Post-capstone, I documented the four structural controls required to move from a
 
 - **Orchestration defines system truth.** Execution cutoffs and token limits dictate what evidence an agent sees. Outputs are bounded by pipeline execution not data availability.
 - **Precision measures wrong answers, recall measures missed obligations.** Only one of those turns into a regulatory finding.
-- **The document that doesn't decay.** Point-in-time readiness assessment rots within a quarter, leaked a year later, most gaps are fixed. A continuously updated coverage map removes that decay—creating a permanently current inventory of every place an org can't prove compliance. It's also a live adversary target list and discoverable legal artifact. Classification, access control, retention, legal counsel review must be settled *before* a pilot starts, not after.
+- **The document that doesn't decay.** Point-in-time readiness assessment rots within a quarter, leaked a year later, most gaps are fixed. Continuously updated coverage map removes that decay creating a permanently current inventory of every place an org can't prove compliance. Also a live adversary target list and discoverable legal artifact. Classification, access control, retention, legal counsel review must be settled before a pilot starts, not after.
 
 ### Next steps
 
-1. **Stateful orchestration & coverage-aware scoring:** Add object-level checkpointing and expose processing coverage (`processed objects / total objects`) so partial runs cannot emit false completeness signals.
-2. **Practitioner UX v2:** Ship starter prompts, standard-to-regulation reverse lookup, aggregate run score distributions, and cross-run diffing based on usability study findings.
+1. **Stateful orchestration & coverage-aware scoring:** Add object level checkpointing and expose processing coverage (`processed objects / total objects`) so partial runs can't emit false completeness signals.
+2. **Practitioner UX v2:** Ship starter prompts, standard-to-regulation reverse lookup, aggregate run score distributions and crossrun diffing based on usability study findings.
 3. **Structured ingestion:** Expand beyond PDFs to web/structured regulatory sources (DORA RTS/ITS, PRA Rulebook, SS7/24) with consistent semantic normalization.
-4. **Empirical score calibration:** Replace heuristic priority weights with weights calibrated against human reviewer sign-offs and overrides.
-5. **Audit layer before pilot:** Ship version pinning and tamper-evident sign-off ledgers prior to running the gated zero-miss historical shadow run.
+4. **Empirical score calibration:** Replace heuristic priority weights with weights calibrated against human reviewer signoffs and overrides.
+5. **Audit layer before pilot:** Ship version pinning and tamper evident signoff ledgers prior to running the gated zero-miss historical shadow run.
 
 ---
 
