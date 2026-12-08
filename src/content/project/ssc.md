@@ -48,15 +48,15 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 
 - **Earned TV PR & short form video:** I pitched local broadcast desks on our combination of student founders, local flavor, and 100% profit reinvestment, securing a live **KING 5 News** segment (Jan 17, 2026) at $0 media spend. To extend its shelf life, I filmed and edited **3 Instagram Reels** covering popups and the broadcast, generating **2K organic views**.
 
+### 3. Licensed In House Production & Retail Fulfillment
+
+Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
+
 ![Brand kit and label prototypes production](./_assets/news.jpg)
 ![Brand kit and label prototypes production](./_assets/insta.png)
 <video>
   <source src="/media/demo.mp4" type="video/mp4" />
 </video>
-
-### 3. Licensed In House Production & Retail Fulfillment
-
-Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
 
 ## Results & Impact
 
@@ -64,8 +64,6 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 - **Omnichannel fulfillment:** **200+ orders** produced in house across D2C, local popups, and official **UW Bookstores** retail placement.
 - **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, and local cafe/wellness partnerships at **$0 paid ad spend**.
 - **Mission delivered:** **100% of net profits** reinvested into the Buerk Center to fund future student founders.
-
-![Brand kit and label prototypes production](./_assets/product.jpg)
 
 ## Takeaways & Next Steps
 
