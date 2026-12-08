@@ -1,6 +1,6 @@
 ---
 title: "Confidence Is Not Coverage: Fail-Closed Compliance Mapping"
-description: "Led Microsoft-sponsored capstone cutting first-pass EU DORA and UK SS6/24 gap review from weeks to hours."
+description: "Led Microsoft capstone cutting regulatory gap review from 2 weeks to hours across 400+ pages of EU DORA & UK SS6/24."
 role: "Technical Product & Project Manager"
 date: 2026-06-01
 stack: ["Azure AI Foundry", "Azure Data Factory", "Copilot", "BERTScore", "Cosine Similarity", "Azure DevOps", "GRC"]
