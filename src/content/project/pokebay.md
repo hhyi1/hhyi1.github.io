@@ -3,7 +3,7 @@ title: 🌊"32% more Google reviews from a local website launch"
 description: "Led Web Impact UI/UX design for Poke Bay in Seattle's U District, shipping a responsive site in two months."
 role: "UI/UX Designer"
 date: 2024-05-01
-stack: ["UI/UX Design", "Wireframing", "Prototyping", "Visual Identity", "Responsive Design", "Developer Handoff"]
+stack: ["UI-UX Design", "Wireframing", "Prototyping", "Visual Identity", "Responsive Design", "Developer Handoff"]
 liveUrl: "https://webimpactuw.github.io/poke-bay/"
 sourceUrl: "https://webimpactuw.github.io/poke-bay/"
 ---
