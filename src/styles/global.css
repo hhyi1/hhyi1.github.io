@@ -868,3 +868,27 @@ ul.work-list a:focus-visible {
     width: 100%;
   }
 }
+
+.post-article .media-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+  margin: 24px 0;
+}
+
+.post-article .media-row p {
+  margin: 0;
+}
+
+.post-article .media-row img,
+.post-article .media-row video {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .post-article .media-row {
+    grid-template-columns: 1fr;
+  }
+}
