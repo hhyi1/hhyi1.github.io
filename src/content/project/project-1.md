@@ -3,12 +3,12 @@ title: "Confidence Is Not Coverage: Fail-Closed Compliance Mapping"
 description: "Led a 5-person Microsoft-sponsored capstone cutting first-pass regulatory gap review from 1–2 weeks to hours across 400+ pages of EU DORA and UK SS6/24."
 role: "Technical Product & Project Manager"
 date: 2026-06-01
-stack: ["Azure AI Foundry", "Azure Data Factory", "Azure AI Search", "Copilot Studio", "BERTScore", "Cosine Similarity", "Azure DevOps", "GRC Architecture"]
+stack: ["Azure AI Foundry", "Azure Data Factory", "Copilot", "BERTScore", "Cosine Similarity", "Azure DevOps", "GRC"]
 liveUrl: "https://drive.google.com/file/d/1R8snGR0M1wHEIbQpzP1TNV-3hik3KVt7/view?usp=sharing"
 sourceUrl: "https://drive.google.com/file/d/1n8HwPXjtuUaAIGwOpHZ5nd9Rr32BbTVN/view?usp=sharing"
 ---
 
-Over a 6-month Microsoft-sponsored capstone (Jan–Jun 2026), I led a 5-member cross-functional engineering team to automate first-pass regulatory gap assessment. The original brief framed compliance as "manual, slow, and error-prone," but primary EU and UK rulebooks showed speed was only half the problem: under direct financial supervision, an overconfident AI summary creates **internal false assurance**. We built a fail-closed, multi-agent Copilot mapping 400+ pages of EU DORA and UK SS6/24 text to internal security controls at 90% mapping coverage—shifting reviewer effort from parsing legal text to resolving actual gaps.
+Over a 6-month Microsoft-sponsored capstone I led a 5-member cross functional engineering team to automate first-pass regulatory gap assessment. The original brief framed compliance as "manual, slow, error prone," but primary EU and UK rulebooks showed speed was only half the problem: under direct financial supervision, an overconfident AI summary creates **internal false assurance**. We built a fail-closed, multi-agent Copilot mapping 400+ pages of EU DORA and UK SS6/24 text to internal security controls at 90% mapping coverage, shifting reviewer effort from parsing legal text to resolving actual gaps.
 
 ### What shipped
 
@@ -23,12 +23,12 @@ Over a 6-month Microsoft-sponsored capstone (Jan–Jun 2026), I led a 5-member c
 
 ## Overview
 
-- **Setup:** 6-month Microsoft-sponsored UW Information School capstone (Jan–Jun 2026), followed by a standalone production architecture spec (Jul–Aug 2026).
-- **Baseline:** Established frameworks (SOC 2, ISO 27001, NIST) ship with vendor crosswalks. New supervisory regimes ship with none. Compliance teams reconstruct control-to-rule linkages from scratch each cycle—a map that decays the moment either side changes.
-- **Constraints:**
-  - **Pre-GA prototyping environment:** Intermittent access and platform instability required continuous scope triage.
-  - **Platform ceilings:** Long-form regulatory PDFs exceeded native token and customization limits inside Copilot Studio and Azure AI Foundry.
-  - **Confidentiality:** Proprietary internal security standards, workflows, and org metrics are omitted; regulatory framing uses public EU and UK records.
+**Setup:** 6-month Microsoft-sponsored UW Information School capstone (Jan–Jun 2026), followed by a standalone production architecture spec (Jul–Aug 2026).
+**Baseline:** Established frameworks (SOC 2, ISO 27001, NIST) ship with vendor crosswalks. New supervisory regimes ship with none. Compliance teams reconstruct control-to-rule linkages from scratch each cycle—a map that decays the moment either side changes.
+**Constraints:**
+- **Pre-GA prototyping environment:** Intermittent access and platform instability required continuous scope triage.
+- **Platform ceilings:** Long-form regulatory PDFs exceeded native token and customization limits inside Copilot Studio and Azure AI Foundry.
+- **Confidentiality:** Proprietary internal security standards, workflows, and org metrics are omitted; regulatory framing uses public EU and UK records.
 
 ## Challenge
 
@@ -39,15 +39,15 @@ Direct oversight of hyperscale cloud providers turns compliance from periodic at
 - **Coordinated supervisors, divergent texts:** January 2026 EU–UK memorandum of understanding enables shared oversight across rulebooks regulators deliberately kept nonidentical (divergent incident definitions).
 
 UK regulators also explicitly ruled out standard RAG-chatbot shortcut:
-1. **Certifications prove nothing alone:** ISO 27001 does not close systemic-risk obligations without direct inspection.
-2. **Anti-checkbox by design:** Regulators refused to prescribe a self-assessment template.
-3. **No shared-responsibility escape hatch:** Pointing to "customer responsibility" cannot close a systemic-risk gap.
+1. **Certifications prove nothing alone.** ISO 27001 does not close systemic-risk obligations without direct inspection.
+2. **Anti-checkbox by design.** Regulators refused to prescribe a self-assessment template.
+3. **No shared-responsibility escape hatch.** Pointing to "customer responsibility" cannot close a systemic-risk gap.
 
 An LLM returning a high confidence score and a green check hides uncovered obligations until an examiner finds them.
 
 ## Approach
 
-### 1. Product & Delivery Execution (TPM)
+### 1. Product & Delivery Execution
 
 Leading a 5-member engineering team inside volatile Pre-GA environment meant managing technical risk every week:
 
@@ -56,17 +56,17 @@ Leading a 5-member engineering team inside volatile Pre-GA environment meant man
 - **Problem reframing:** Pushed team beyond initial "automate tickets" brief after primary regulatory research showed that *defensible gap surfacing*, not ticket volume was what compliance leaders actually needed.
 
 ### 2. Shipped Architecture & Scoring
-1. **Azure Data Factory** — automated ingestion, document normalization, and scalable chunking across 400+ pages of EU DORA and UK SS6/24 PDFs.
-2. **Azure AI Foundry** — obligation extraction and structured reasoning.
-3. **Azure AI Search** — semantic/ontology mapping, multi-signal scoring, and gap reporting.
-4. **Copilot Studio** — conversational interface and remediation task generation.
+1. **Azure Data Factory**: automated ingestion, document normalization, and scalable chunking across 400+ pages of EU DORA and UK SS6/24 PDFs.
+2. **Azure AI Foundry**: obligation extraction and structured reasoning.
+3. **Azure AI Search**: semantic/ontology mapping, multi-signal scoring, and gap reporting.
+4. **Copilot Studio**: conversational interface and remediation task generation.
 
 <!-- Visual: 4-stage Azure pipeline diagram showing automated ADF chunking into the human review queue -->
 
-**Why BERTScore + cosine similarity—and where they stop:**
+**Why BERTScore + cosine similarity and limitations:**
 Subjective LLM justifications do not survive audit scrutiny. I researched and built a reproducible scoring layer combining **BERTScore** (contextual token alignment) and **cosine similarity** (embedding proximity) for every requirement-to-control match.
 
-Crucially, semantic similarity does *not* prove legal entailment—two clauses can score high on similarity while stating opposite duties (e.g., a mandate vs. an exemption). Because of that limit, we decoupled scoring into three signals:
+Semantic similarity does not prove legal entailment—two clauses can score high on similarity while stating opposite duties (like mandate vs. exemption). Because of that limit we decoupled scoring into three signals:
 
 1. **Confidence Score:** Alignment strength (BERTScore + cosine similarity).
 2. **Risk Score:** Degree of uncovered regulatory obligation.
@@ -85,7 +85,7 @@ Usability testing against three research questions (unassisted prompting, JSON r
 | **Extraction trusted over mapping**—and beat manual baselines. | **Reverse lookup** (internal standard → regulations view) for control owners. |
 | **Reviewers skip straight to gaps** (*"What's the gap?"* not *"Show the mapping"*). | **Aggregate score distributions** across full runs and **run diffing** to surface changes between cycles. |
 
-### 3. Production Hardening Spec (Jul–Aug 2026)
+### 3. Production Hardening Spec
 
 Post-capstone, I documented the four structural controls required to move from a working prototype to an audit-defensible production system:
 
