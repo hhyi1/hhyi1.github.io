@@ -11,7 +11,7 @@ As a Technology Consultant through **HPE Force for Good** and UW Foster School o
 ## Overview
 
 - **Client & stack:** California based softball apparel brand selling women's gear and custom team jerseys on **Shopify**, operated by a solo founder and two contractors across **Zoho (CRM, Mail, Drive)**, **Canva**, and **Excel**.
-- **Scope:** 10 week advisory engagement (Mar 2024 to Jun 2024) under UW Foster *MGMT 440* and HPE's *SMB Technical Transformation* program. No custom code build; our job was diagnosis, vendor vetting, and a rollout roadmap. *(Client anonymized for confidentiality.)*
+- **Scope:** 10 week advisory engagement (Mar 2024 to Jun 2024) under UW Foster MGMT 440 and HPE's SMB Technical Transformation program. No custom code build; our job was diagnosis, vendor vetting, rollout roadmap. *(Client anonymized for confidentiality.)*
 
 ## Challenge
 
@@ -45,17 +45,17 @@ I owned the **Kickflip** and **Infinite Options** evaluations, running a live wa
 
 After live demos with both finalists, we compared total annual cost and labor savings against a modeled $1M revenue benchmark:
 
-- **Primary pick (Zakeke):** Cheaper at scale (**$22.2K/yr** with annual discount + 1.7% fee vs. Kickflip's **$25.8K/yr**), higher modeled return (**6.04x vs. 5.05x**), plus 3D/AR previews and sports printing compatibility.
+- **Primary pick (Zakeke):** Cheaper at scale (**\$22.2K/yr** with annual discount + 1.7% fee vs. Kickflip's **\$25.8K/yr**), higher modeled return (**6.04x vs. 5.05x**), plus 3D/AR previews and sports printing compatibility.
 - **Lean fallback (Kickflip):** Zero fixed monthly fee, simpler setup, and hands on video support if the founder prefers lower upfront commitment.
-- **Handoff:** Delivered an 8 stage rollout schedule, risk mitigations (including Zakeke's 100 product cap and buyer learning curve), and direct vendor introductions.
+- **Handoff:** Delivered an 8 stage rollout schedule, risk mitigations (+Zakeke's 100 product cap and buyer learning curve), direct vendor introductions.
 
 <!-- Visual: Cost & ROI comparison table + rollout timeline -->
 
 ## Results & Impact
 
 - **Projected savings:** Modeled a **30% efficiency gain** and **~20 hours/month saved** ($6K/yr) in manual mockup labor by cutting email back and forth.
-- **Client reaction:** After our final pitch, the founder told the team: *"I wish I could hire all of you guys to help with implementation!"*
-- **Recognition:** Awarded the **HPE Force for Good Certificate of Project Completion** (June 2024).
+- **Client reaction:** After our final pitch, founder announced: *"I wish I could hire all of you guys to help with implementation!"*
+- **Recognition:** Awarded the **HPE Force for Good Certificate of Project Completion**.
 
 <!-- Visual: HPE Force for Good Certificate of Project Completion -->
 
