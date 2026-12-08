@@ -1,14 +1,14 @@
 ---
-title: "Seattle Seasoning Co.: Record two week breakeven, 100% profits reinvested"
+title: "Seattle Seasoning Co: Record two week breakeven, 100% profits reinvested"
 description: "Built brand, packaging, Shopify store, and earned TV PR for a student CPG startup."
 role: "Cofounder, CMO"
 date: 2026-03-01
-stack: ["Campaign Strategy", "GTM", "AI Creative Workflows", "Brand Identity", "Product Design", "CPG Operations"]
+stack: ["GTM", "Campaign Strategy", "AI Creative Workflows", "Brand Identity", "Product Design", "CPG Operations"]
 liveUrl: "https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3"
 sourceUrl: "https://www.instagram.com/seattleseasoningco/"
 ---
 
-As Cofounder & CMO of **Seattle Seasoning Co.**, I pitched investors for seed funding and launched a physical CPG brand with five University of Washington cofounders, reinvesting 100% of net profits into the Arthur W. Buerk Center for Entrepreneurship to fund future student founders. Owning visual identity, packaging prototyping, Shopify, organic campaigns, earned TV PR, and monthly in house production, we became the **first team in cohort history to break even within two weeks** closing at **$3.6K in sales** and **UW Bookstores** placement at **$0 paid ad spend**.
+As Cofounder & CMO of **Seattle Seasoning Co.**, I pitched investors for seed funding and launched a physical CPG brand with five University of Washington cofounders, reinvesting 100% of net profits into the Arthur W. Buerk Center for Entrepreneurship to fund future student founders. Owning visual identity, packaging prototyping, Shopify, organic campaigns, earned TV PR, and monthly in house production, we became the **first team in cohort history to break even within two weeks** closing at *closing at **\$3.6K in sales** and **UW Bookstores** placement at **\$0 paid ad spend**.
 
 ## Overview
 
@@ -35,7 +35,7 @@ I built the visual identity, brand kit, and **Shopify storefront** around Pacifi
 
 ![Brand kit and label prototypes production](./_assets/brand.jpg)
 ![Brand kit and label prototypes production](./_assets/print2.jpg)
-![Brand kit and label prototypes production](./_assets/product.jpg)
+![Brand kit and label prototypes production](./_assets/label.jpg)
 
 ### 2. Four Organic Campaigns, Short Form Video & Earned TV PR
 
@@ -50,7 +50,7 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 
 ![Brand kit and label prototypes production](./_assets/news.jpg)
 ![Brand kit and label prototypes production](./_assets/val.png)
-<video controls playsinline width="100%">
+<video controls playsinline width="50%">
   <source src="/media/demo.mp4" type="video/mp4" />
 </video>
 
@@ -58,16 +58,14 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 
 Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
 
-![Brand kit and label prototypes production](./_assets/label.jpg)
-
 ## Results & Impact
 
-- **Cohort record:** First startup in program history to reach breakeven in **14 days**, closing at **$3.6K in sales** on $10 units.
+- **Cohort record:** First startup in program history to reach breakeven in **14 days**, closing at **\$3.6K in sales** on \$10 units.
 - **Omnichannel fulfillment:** **200+ orders** produced in house across D2C, local popups, and official **UW Bookstores** retail placement.
 - **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, and local cafe/wellness partnerships at **$0 paid ad spend**.
 - **Mission delivered:** **100% of net profits** reinvested into the Buerk Center to fund future student founders.
 
-![Brand kit and label prototypes production](./_assets/popup.jpg)
+![Brand kit and label prototypes production](./_assets/product.jpg)
 
 ## Takeaways & Next Steps
 
@@ -79,3 +77,6 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 ### How I'd scale it next
 - **Build a wholesale pipeline:** Transition production to a regional copacker and scale wholesale: prove velocity in indie grocers, then regional chains, then bulk buyers like Costco.
 - **Move AI upstream into GTM:** Tier regional retail targets, stress test wholesale margin floors before pitching, and tailor buyer outreach around local press.
+  
+![Brand kit and label prototypes production](./_assets/team.jpg)
+*the dream team seasoning cofounders*
