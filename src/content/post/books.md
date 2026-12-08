@@ -5,14 +5,14 @@ description: "Updated 07-2026."
 tags: ["documentation", "reading", "writing"]
 ---
 
-Ever since I could remember, I’ve had books close by. In elementary school I once borrowed 100 at once- I remember the giddiness, struggling to balance the wobbly stack in my tiny arms and twirling the receipt like a gymnast’s ribbon➰. My favorite reading spot was a quaint red gingham armchair. I would spend hours and hours settled in, flying through one book after another. Dad always emphasized “reading is most important” and limitlessly provided resources to read. \
+Ever since I could remember, I’ve had books close by. In elementary school I once borrowed 100 at once- I remember the giddiness, struggling to balance the wobbly stack in my tiny arms and twirling the receipt like a gymnast’s ribbon➰. My favorite reading spot was a quaint red gingham armchair. I would spend hours and hours settled in, flying through one book after another. Dad always emphasized “reading is most important” and limitlessly provided resources to read.
 
 Three reasons for publishing this list:
 1. I want to see what my thinking was at that time, as the books I read tell the story.
 2. I’ve always dreamt of having my own personal library, so why not start  digital?
 3. Some people might be interested.
 
-Currently, I’ve read number 326 books in my life. I just started recording so this list is accurate from 2024+. I’ve read far more books before that but cannot recall all of them. \
+Currently, I’ve read number 326 books in my life. I just started recording so this list is accurate from 2024+. I’ve read far more books before that but cannot recall all of them. 
 
 Each book is rated out of 5: \
 1 - did not like/understand book \
@@ -34,7 +34,7 @@ r - reread
 - To this day, a great book book still feels magical. It’s something I’ll do and enjoy until the day I die.
 
 ## How to use this list of every book I've ever read
-Hope this list inspires your next read. Sorted by most recently read. \
+Hope this list inspires your next read. Sorted by most recently read.
 
 [The best books I've ever read](#the-best-books-ive-ever-read) \
 [2026 – 22 years old](#2026--22-years-old) \
@@ -47,25 +47,25 @@ Hope this list inspires your next read. Sorted by most recently read. \
 
 ## The best books I've ever read
 ### Vibe – Adam Grant
-Age when read: 22
+Age when read: 22 \
 Kind of sad that our generation has come to a point where we read about how to connect, but if you’re going to read anyway read this one. It points out how to treat conflict and understand others who think differently from you.
 ### Deep Work – Cal Newport
-Age when read: 22
+Age when read: 22 \
 Disruptive framing on cognitive scarcity that redefined how I compound my true efforts. As AI cheapens the execution process what’s valued is the depth of work. A survival guide for Gen Z, who are robbed so much of their attention.
 ### Empire of AI – Karen Hao
-Age when read: 21
+Age when read: 21 \
 As former ChatGPT enthusiast this book opened my eyes to the unfamiliar transparent truth behind Artificial Intelligence. I’ve come to question how we, as information consumers and producers can build stronger agency and governance for ethical digital systems.
 ### The Magic of Thinking Big – David Schwartz
-Age when read: 21
+Age when read: 21 \
 Refresher in how to take a step back and bask in the “Big Picture”. Being open minded and channeling unwavering self belief into real, measurable action. Failing fast often leads to quicker success than one perfect” attempt. make it > make it work > make it pretty (if time permits).
 ### Designing Experiences – J. Rossman and Matthew Duerden
-Age when read: 20
+Age when read: 20 \
 Contradictory to visual design as the title might suggest, this creative take on “experience curation” for everyday moments redefined how I set the stage for my customers and audience.
 ### Harry Potter and the Sorcerer’s Stone – J.K. Rowling
-Age when read: 10
+Age when read: 10 \
 The first book that drew visuals in my mind while reading. The vivid dialogue and immersive scenes  felt like watching a movie right before my eyes. Admirable worldbuilding that transported me to another realm. I will always prefer the book over the movies. When reading what your imagination says goes, there is no one “Harry Potter”.
 ### The Giving Tree – Shel Silverstein
-Age when read: 5 (probably)
+Age when read: 5 (probably) \
 Because you love and care, you give. It’s natural to provide for people you’re fond of but is it the same for strangers? This made me reflect what love means at its core and why it’s foundational to what we do. Actions reveal where the heart is. How can I live a life of inspiration, lasting after I go?
 
 ## 2026 – 22 years old
@@ -233,6 +233,5 @@ The Poky Little Puppy – by Janette Sebring Lowrey – 3/5 \
 Don’t Let the Pigeon Drive the Bus! – by Mo Willems – 5/5 \
 Corduroy – by Don Freeman – 5/5 \
 Goodnight Moon – by Margaret Wise Brown – 5/5 \
-If You Give a Mouse a Cookie – by Laura Numeroff – 5/5 \
-
+If You Give a Mouse a Cookie – by Laura Numeroff – 5/5
 THE END
