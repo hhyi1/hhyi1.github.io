@@ -53,10 +53,16 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
 
 ![Brand kit and label prototypes production](./_assets/news.jpg)
-![Brand kit and label prototypes production](./_assets/insta.png)
-<video>
+
+<div class="media-row">
+
+![Instagram post for Seattle Seasoning Co.](./_assets/insta.png)
+
+<video controls playsinline>
   <source src="/media/demo.mp4" type="video/mp4" />
 </video>
+
+</div>
 
 ## Results & Impact
 
@@ -76,7 +82,5 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 - **Build a wholesale pipeline:** Transition production to a regional copacker and scale wholesale: prove velocity in indie grocers, then regional chains, then bulk buyers like Costco.
 - **Move AI upstream into GTM:** Tier regional retail targets, stress test wholesale margin floors before pitching, and tailor buyer outreach around local press.
   
-<figure>
-  <img src="./_assets/team.jpg" alt="Seattle Seasoning Co. Cofounders" />
-  <figcaption>Fellow cofounders, the dream team.</figcaption>
-</figure>
+![Brand kit and label prototypes production](./_assets/team.jpg)
+seasoning founders, the dream team.
