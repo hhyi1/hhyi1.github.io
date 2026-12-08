@@ -83,4 +83,4 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 - **Move AI upstream into GTM:** Tier regional retail targets, stress test wholesale margin floors before pitching, and tailor buyer outreach around local press.
   
 ![Brand kit and label prototypes production](./_assets/team.jpg)
-seasoning founders, the dream team.
+seasoning founders, the dream team🧂 
