@@ -1,64 +1,19 @@
 ---
-title: "Hello, world"
-publishDate: 2026-03-01
-description: "A first post — and a quick tour of what the writing template can render."
-tags: [ intro, demo, guide ]
+title: "Institutions are arguments"
+publishDate: 2024-06-17
+description: "What a Dutch hotel lounge, GLAM framework and floating book club taught me about questioning institutional defaults."
+tags: ["systems-thinking", "amsterdam", "design", "institutions"]
 ---
+Put an Informatics undergrad in a room full of Master of Library Science (MLIS) students dissecting the philosophy of institutional memory and you spend the first hour feeling like you started Friends on season five. They brought experience of archives, I brought fresh eyes of a newbie: *Wait, why do we assume that’s true?*
 
-Welcome. This is the first post in your new blog. Replace it (or delete it) when you write your first real post.
+Our classroom in Amsterdam made that question easier to ask. Instead of fluorescent lecture hall with rigid chairs we gathered in the cozy family run hotel lounge with cherry wood walls, string lights, mismatched sofas and of course, *hagelslag* (chocolate sprinkles for breakfast, a genius Dutch revelation) still on our fingers. Even a classroom is an institutional default. Take away the rows of desks and ideas stop moving in one direction.
 
-## Headings, lists, links
+Before this trip I treated galleries, libraries, archives, museums (GLAM) as fixed categories like breakfast and lunch. In reality they represent competing relationships to access and truth. Is an object meant to be used or preserved? When you digitize a medieval manuscript is it a copy, translation or betrayal? Every institution is stuck solving the same paradox between living *culture* and controlled *cultural heritage*: how do you preserve something without sanitizing it?
 
-The body uses Newsreader for serif text and JetBrains Mono for code. Lists work the way you'd expect:
+The best answer I observed wasn't preservation. It was displacement. Taking what works in one setting and transplanting it somewhere unexpected.
 
-- A bullet
-- Another bullet
-- Yet another
+Librarian Audrey Barbakoff noticed commuters had 30 minutes of idle time on water so she started *Ferry Tales*, a floating book club (literally). To pull it off she had to negotiate with transit authorities and library boards to effectively redefine where a library even exists. *That's not even a librarian's job.* Ask yourself: *Who wrote the job description in the first place?*
 
-Numbered lists too:
+It’s like a piano teacher insisting on practicing scales when the student just wants to play the song stuck in their head. Every system eventually hits the line where *professional expertise* becomes *professional gatekeeping* and "mission creep" becomes the excuse to never adapt.
 
-1. First item
-2. Second item
-3. Third item
-
-Inline links — like [Astro's docs](https://docs.astro.build) — are styled subtly, hover to confirm.
-
-## Code
-
-Fenced code blocks are rendered by [Expressive Code](https://expressive-code.com), with syntax highlighting, a copy
-button on hover, and a `min-light`/`min-dark` theme that follows the toggle:
-
-```ts
-function greet(name: string): string {
-    return `Hello, ${name}!`;
-}
-```
-
-```bash
-# CLI blocks render as terminals.
-pnpm install
-pnpm dev
-```
-
-## Math
-
-[KaTeX](https://katex.org) is wired up. Inline like $E = mc^2$ and as a display:
-
-$$
-\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}
-$$
-
-## Quotes & emphasis
-
-> A blockquote sits with a left rule, in italics, slightly muted.
->
-> Multiple paragraphs work.
-
-You can use *emphasis* and **strong** the usual way.
-
-## What's next
-
-- Edit `src/site.config.ts` with your name, profile, and (optionally) Giscus and analytics IDs.
-- Replace `src/content/page/about.md` with your own bio.
-- Drop new posts into `src/content/post/` — the filename becomes the URL slug.
-- See the README for full setup and customization steps.
+I left the Netherlands seeing institutions less as permanent fixtures and more as arguments: answers to questions that could have been answered differently.
