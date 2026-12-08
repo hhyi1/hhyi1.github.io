@@ -1,6 +1,6 @@
 ---
 title: "Every Book I've Ever Read"
-publishDate: 2024-03-12
+publishDate: 2025-03-12
 description: "Updated 07-2026."
 tags: ["documentation", "reading", "writing"]
 ---
