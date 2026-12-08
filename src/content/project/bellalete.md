@@ -1,6 +1,6 @@
 ---
-title: "HPE Force for Good: shopify vendor due diligence & 30% projected efficiency gain"
-description: "Led Shopify customization vendor due diligence and built rollout plan for California youth athletics brand."
+title: "30% projected efficiency gain in custom Shopify orders"
+description: "HPE Force for Good engagement: vetted Shopify customization vendors and built rollout roadmap for California youth athletics brand."
 role: "Technology Consultant"
 date: 2024-06-03
 stack: ["Vendor Due Diligence", "Ecommerce Strategy", "Shopify Integrations", "Workflow Analysis", "ROI Modeling"]
