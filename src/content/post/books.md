@@ -21,7 +21,7 @@ Each book is rated out of 5:
 3 - good \
 4 - very good \
 5 - One of the best I’ve read \
-r - reread \
+r - reread
 
 Reflections I had while compiling:
 - I read mostly fiction when I was younger without a certain agenda. Today I mostly read nonfiction for a particular goal: to build expertise, challenge my perspective or understand someone’s thinking.
@@ -72,7 +72,7 @@ Vibe: The Secrets of Strong Connections in a Lonely World – Adam Grant – 5/5
 Show Your Work – Austin Kleon – 4/5 \
 Deep Work – Cal Newport – 5/5 \
 Digital Operational Act (DORA) \
-The 10X Rule: The Only Difference Between Success and Failure – by Grant Cardone – 4/5 \
+The 10X Rule: The Only Difference Between Success and Failure – by Grant Cardone – 4/5
 
 ## 2025 – 21 years old
 Originals: How Non-Conformists Move the World – by Adam Grant – 5/5 \
@@ -84,7 +84,7 @@ NIST CSF 2.0 \
 Work the System: The Simple Mechanics of Making More and Working Less – by Sam Carpenter – 3/5 \
 The Magic of deep – by David Schwartz – 5/5 \
 Co-Intelligence: Living and Working with AI – by Ethan Mollick – 3/5 \
-50 Big Ideas You Really Need to Know – by Ben Dupré – 3/5 \
+50 Big Ideas You Really Need to Know – by Ben Dupré – 3/5
 
 ## 2024 – 20 years old
 The Happiest Kids in the World: How Dutch Parents Help Their Kids by Doing Less – by Rina Mae Acosta and Michele Hutchison – 4/5 \
@@ -93,7 +93,7 @@ The year of living Danishly : uncovering the secrets of the world’s happiest c
 Living with Complexity – by Don Norman – 3/5 \
 Hello World: Where Design Meets Life – by Alice Rawsthorn – 3/5 \
 Universal Principles of UX – by Irene Pereyra – 3/5 \
-You Matter – Christian Robinson – 4/5 \
+You Matter – Christian Robinson – 4/5
 
 ## 2022-23 – 18-19 years old
 How to Win Friends and Influence People – Dale Carnegie – 5/5 \
@@ -105,7 +105,7 @@ Emma – by Jane Austen – 3/5 \
 Northanger Abbey – by Jane Austen – 3/5 \
 Persuasion – by Jane Austen – 3/5 \
 Grit: The Power of Passion and Perseverance – by Angela Duckworth – 5/5 \
-The Hobbit – by J.R.R. Tolkien – 3/5 \
+The Hobbit – by J.R.R. Tolkien – 3/5
 
 ## 2019-21 – 15-17 years old
 Jane Eyre – by Charlotte Brontë – 3/5 \
@@ -136,7 +136,7 @@ Hamlet – by William Shakespeare – 3/5 \
 The House on Mango Street – by Sandra Cisneros – 3/5 \
 Slaughterhouse-five – by Kurt Vonnegut – 3/5 \
 The Art of Thinking Clearly – by Rolf Dobelli – 3/5 \
-Data Science For Dummies – by Lillian Pierson – 2/5 \
+Data Science For Dummies – by Lillian Pierson – 2/5
 
 ## 2016-18 – 12-14 years old
 When You Reach Me – by Rebecca Stead – 3/5 \
@@ -158,7 +158,7 @@ Brave New World – by Aldous Huxley – 3/5 \
 The Catcher in the Rye – by J.D. Salinger – 3/5 \
 Everything, Everything – by Nicola Yoon – 5/5 \
 The Wednesday Wars – by Gary D. Schmidt – 3/5 \
-Little Women – by Louisa May Alcott – 3/5 \
+Little Women – by Louisa May Alcott – 3/5
 
 ## Before 2016
 Wonder – by R.J. Palacio – 4/5 \
@@ -232,6 +232,6 @@ The Poky Little Puppy – by Janette Sebring Lowrey – 3/5 \
 Don’t Let the Pigeon Drive the Bus! – by Mo Willems – 5/5 \
 Corduroy – by Don Freeman – 5/5 \
 Goodnight Moon – by Margaret Wise Brown – 5/5 \
-If You Give a Mouse a Cookie – by Laura Numeroff – 5/5 \
+If You Give a Mouse a Cookie – by Laura Numeroff – 5/5
 
 THE END
