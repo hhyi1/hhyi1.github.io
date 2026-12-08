@@ -52,9 +52,9 @@ const toTagSlug = (tag: string) =>
       </div>
     </header>
 
-    <div class="project-body fade-up" style="--delay: 120ms">
+    <article class="post-article">
       <Content />
-    </div>
+    </article>
 
     {(project.data.liveUrl || project.data.sourceUrl) && (
       <div class="project-actions fade-up" style="--delay: 180ms">
@@ -125,32 +125,6 @@ const toTagSlug = (tag: string) =>
 
   .meta-label {
     color: hsl(var(--theme-text-muted));
-  }
-
-  .project-body {
-    line-height: 1.75;
-    color: hsl(var(--theme-text));
-  }
-
-  .project-body :global(h2),
-  .project-body :global(h3) {
-    font-size: 1.05rem;
-    font-weight: 600;
-    margin: 2rem 0 0.75rem;
-  }
-
-  .project-body :global(ul) {
-    padding-left: 1.25rem;
-    margin: 0 0 1.5rem;
-    list-style-type: disc;
-  }
-
-  .project-body :global(li) {
-    margin-bottom: 0.5rem;
-  }
-
-  .project-body :global(li::marker) {
-    color: hsl(var(--theme-accent));
   }
 
   .project-actions {
