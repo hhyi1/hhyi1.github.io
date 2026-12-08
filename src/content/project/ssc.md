@@ -1,6 +1,6 @@
 ---
 title: "Record two week breakeven, 100% profits reinvested"
-description: "Built brand, packaging, Shopify store and earned TV PR for Seattle Seasoning Co. a student CPG startup."
+description: "Built brand, packaging, Shopify store and earned TV PR for Seattle Seasoning Co, student CPG startup."
 role: "Cofounder, CMO"
 date: 2026-03-01
 stack: ["GTM", "Campaign Strategy", "AI Creative Workflows", "Brand Identity", "Product Design", "CPG Operations", "Shopify Integrations"]
