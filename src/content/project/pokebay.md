@@ -8,14 +8,9 @@ liveUrl: "https://webimpactuw.github.io/poke-bay/"
 sourceUrl: "https://webimpactuw.github.io/poke-bay/"
 ---
 
-I led a cross functional UI/UX design team through **Web Impact** (University of Washington) to design and ship a responsive website for **Poke Bay**, an independent poke shop in Seattle's University District.
+I led a cross functional UI/UX design team through **Web Impact** (University of Washington) to design and ship a responsive website for **Poke Bay**, an independent poke shop in Seattle's University District. Goal was to replace a limited online footprint with a bright, easy to browse site built to attract Gen Z and campus diners. Two months from client kickoff to production launch.
 
-## Overview
-
-- **Goal:** Replace a limited online footprint with a bright, easy to browse site built to attract Gen Z and campus diners.
-- **Timeline:** Two months from client kickoff to production launch.
-
-## Process & What Shipped
+## Process
 
 ### 1. Brainstorm
 Scoped how to make Poke Bay easier to discover online and aligned designers and developers on a clear build plan.
