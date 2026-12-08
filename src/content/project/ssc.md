@@ -8,7 +8,7 @@ liveUrl: "https://www.instagram.com/seattleseasoningco/"
 sourceUrl: "https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3"
 ---
 
-As Cofounder & CMO of **Seattle Seasoning Co.**, I pitched investors for seed funding and launched a physical CPG brand with five University of Washington cofounders, reinvesting 100% of net profits into the Arthur W. Buerk Center for Entrepreneurship to fund future student founders. Owning visual identity, packaging prototyping, Shopify, organic campaigns, earned TV PR, and monthly in house production, we became the **first team in cohort history to break even within two weeks** closing at *closing at **\$3.6K in sales** and **UW Bookstores** placement at **\$0 paid ad spend**.
+As Cofounder & CMO of **Seattle Seasoning Co.**, I pitched investors for seed funding and launched a physical CPG brand with five University of Washington cofounders, reinvesting 100% of net profits into the [Arthur W. Buerk Center for Entrepreneurship](https://lnkd.in/p/dC_bGt5P) to fund future student founders. Owning visual identity, packaging prototyping, Shopify, organic campaigns, earned TV PR, and monthly in house production, we became the **first team in cohort history to break even within two weeks** closing at *closing at **\$3.6K in sales** and **UW Bookstores** placement at **\$0 paid ad spend**.
 
 ## Overview
 
