@@ -1,5 +1,5 @@
 ---
-title: "Seattle Seasoning Co: record two week breakeven, 100% profits reinvested"
+title: "Seattle Seasoning Co - record two week breakeven, 100% profits reinvested"
 description: "Built brand, packaging, Shopify store, and earned TV PR for a student CPG startup."
 role: "Cofounder, CMO"
 date: 2026-03-01
