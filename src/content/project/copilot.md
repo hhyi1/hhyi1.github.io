@@ -1,5 +1,5 @@
 ---
-title: "Confidence Is Not Coverage: Fail-Closed Compliance Mapping"
+title: "Confidence is not coverage: Fail-closed compliance mapping"
 description: "Led Microsoft capstone cutting regulatory gap review from 2 weeks to hours across 400+ pages of EU DORA & UK SS6/24."
 role: "Technical Product & Project Manager"
 date: 2026-06-01
