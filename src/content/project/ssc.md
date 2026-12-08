@@ -30,7 +30,7 @@ A **$10 retail price point** leaves no margin for agency retainers, copacker min
 
 I built the visual identity, brand kit, and **Shopify storefront** around Pacific Northwest flavor cues, keeping nutritional benefits scannable at a glance.
 
-- **AI accelerated creative:** Using **Gemini, ChatGPT, and Claude** as a production multiplier, I brainstormed campaigns, iterated storefront copy and educational articles, and generated Shopify product photography, shipping full funnel assets at near zero cost so seed capital stayed focused on inventory.
+- **AI accelerated creative:** Using **Gemini, ChatGPT, Claude** as a production multiplier, I brainstormed campaigns, iterated storefront copy and educational articles, and generated Shopify product photography, shipping full funnel assets at near zero cost so seed capital stayed focused on inventory.
 - **Rapid physical label prototyping:** Rather than committing to steep print minimums upfront, I tested low cost label drafts hands on across bottle shapes, materials, and adhesives. Catching curvature fit issues, edge peeling, and smudging early kept prototyping spend low before bulk runs.
 
 <!-- Visual: Brand kit sheet + physical label prototype iterations across shaker bottles + "Smooch & Nooch" heart sticker edition -->
