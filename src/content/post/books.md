@@ -5,17 +5,16 @@ description: "Updated 07-2026."
 tags: ["documentation", "reading", "writing"]
 ---
 
-Ever since I could remember, I’ve had books close by. In elementary school I once borrowed 100 at once- I remember the giddiness, struggling to balance the wobbly stack in my tiny arms and twirling the receipt like a gymnast’s ribbon➰. My favorite reading spot was a quaint red gingham armchair. I would spend hours and hours settled in, flying through one book after another. Dad always emphasized “reading is most important” and limitlessly provided resources to read.
+Ever since I could remember, I’ve had books close by. In elementary school I once borrowed 100 at once- I remember the giddiness, struggling to balance the wobbly stack in my tiny arms and twirling the receipt like a gymnast’s ribbon➰. My favorite reading spot was a quaint red gingham armchair. I would spend hours and hours settled in, flying through one book after another. Dad always emphasized “reading is most important” and limitlessly provided resources to read. \
 
 Three reasons for publishing this list:
 1. I want to see what my thinking was at that time, as the books I read tell the story.
 2. I’ve always dreamt of having my own personal library, so why not start  digital?
 3. Some people might be interested.
 
-Currently, I’ve read number 326 books in my life. I just started recording so this list is accurate from 2024+. I’ve read far more books before that but cannot recall all of them.
+Currently, I’ve read number 326 books in my life. I just started recording so this list is accurate from 2024+. I’ve read far more books before that but cannot recall all of them. \
 
-Each book is rated out of 5:
-
+Each book is rated out of 5: \
 1 - did not like/understand book \
 2 - understood but confusing \
 3 - good \
@@ -25,7 +24,7 @@ r - reread
 
 ![Visual metaphor that reading influences worldview](./_assets/books.jpg)
 
-Reflections I had while compiling:
+**Reflections I had while compiling:**
 - I read mostly fiction when I was younger without a certain agenda. Today I mostly read nonfiction for a particular goal: to build expertise, challenge my perspective or understand someone’s thinking.
 - Now I read in smaller portions. 30 minutes here and there, compared to hours at a time when I was younger.
 - The score I give a book doesn’t necessarily reflect the lasting impact it'll have on me. My younger self tends to give higher ratings to books, compared to being more discerning as I got older.
@@ -35,7 +34,7 @@ Reflections I had while compiling:
 - To this day, a great book book still feels magical. It’s something I’ll do and enjoy until the day I die.
 
 ## How to use this list of every book I've ever read
-Hope this list inspires your next read. Sorted by most recently read.
+Hope this list inspires your next read. Sorted by most recently read. \
 
 [The best books I've ever read](#the-best-books-ive-ever-read) \
 [2026 – 22 years old](#2026--22-years-old) \
@@ -234,6 +233,6 @@ The Poky Little Puppy – by Janette Sebring Lowrey – 3/5 \
 Don’t Let the Pigeon Drive the Bus! – by Mo Willems – 5/5 \
 Corduroy – by Don Freeman – 5/5 \
 Goodnight Moon – by Margaret Wise Brown – 5/5 \
-If You Give a Mouse a Cookie – by Laura Numeroff – 5/5
+If You Give a Mouse a Cookie – by Laura Numeroff – 5/5 \
 
 THE END
