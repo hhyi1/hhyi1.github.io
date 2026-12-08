@@ -49,8 +49,8 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 - **Earned TV PR & short form video:** I pitched local broadcast desks on our combination of student founders, local flavor, and 100% profit reinvestment, securing a live **KING 5 News** segment (Jan 17, 2026) at $0 media spend. To extend its shelf life, I filmed and edited **3 Instagram Reels** covering popups and the broadcast, generating **2K organic views**.
 
 ![Brand kit and label prototypes production](./_assets/news.jpg)
-![Brand kit and label prototypes production](./_assets/val.png)
-<video controls playsinline width="50%">
+![Brand kit and label prototypes production](./_assets/insta.png)
+<video>
   <source src="/media/demo.mp4" type="video/mp4" />
 </video>
 
@@ -78,5 +78,7 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 - **Build a wholesale pipeline:** Transition production to a regional copacker and scale wholesale: prove velocity in indie grocers, then regional chains, then bulk buyers like Costco.
 - **Move AI upstream into GTM:** Tier regional retail targets, stress test wholesale margin floors before pitching, and tailor buyer outreach around local press.
   
-![Brand kit and label prototypes production](./_assets/team.jpg)
-*the dream team seasoning cofounders*
+<figure>
+  <img src="./_assets/team.jpg" alt="Seattle Seasoning Co. Cofounders" />
+  <figcaption>Fellow cofounders, the dream team.</figcaption>
+</figure>
