@@ -33,7 +33,9 @@ I built the visual identity, brand kit, and **Shopify storefront** around Pacifi
 - **AI accelerated creative:** Using **Gemini, ChatGPT, Claude** as a production multiplier, I brainstormed campaigns, iterated storefront copy and educational articles, and generated Shopify product photography, shipping full funnel assets at near zero cost so seed capital stayed focused on inventory.
 - **Rapid physical label prototyping:** Rather than committing to steep print minimums upfront, I tested low cost label drafts hands on across bottle shapes, materials, and adhesives. Catching curvature fit issues, edge peeling, and smudging early kept prototyping spend low before bulk runs.
 
-<!-- Visual: Brand kit sheet + physical label prototype iterations across shaker bottles + "Smooch & Nooch" heart sticker edition -->
+![Brand kit and label prototypes production](./_assets/brand.jpg)
+![Brand kit and label prototypes production](./_assets/print2.jpg)
+![Brand kit and label prototypes production](./_assets/product.jpg)
 
 ### 2. Four Organic Campaigns, Short Form Video & Earned TV PR
 
@@ -46,11 +48,17 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 
 - **Earned TV PR & short form video:** I pitched local broadcast desks on our combination of student founders, local flavor, and 100% profit reinvestment, securing a live **KING 5 News** segment (Jan 17, 2026) at $0 media spend. To extend its shelf life, I filmed and edited **3 Instagram Reels** covering popups and the broadcast, generating **2K organic views**.
 
-<!-- Visual: KING 5 News broadcast still + Pacha / Yerbana popup photo + Reel thumbnails / "Smooch & Nooch" Valentine's bundle -->
+![Brand kit and label prototypes production](./_assets/news.jpg)
+![Brand kit and label prototypes production](./_assets/val.png)
+<video controls playsinline width="100%">
+  <source src="/media/demo.mp4" type="video/mp4" />
+</video>
 
 ### 3. Licensed In House Production & Retail Fulfillment
 
 Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
+
+![Brand kit and label prototypes production](./_assets/label.jpg)
 
 ## Results & Impact
 
@@ -58,6 +66,8 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 - **Omnichannel fulfillment:** **200+ orders** produced in house across D2C, local popups, and official **UW Bookstores** retail placement.
 - **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, and local cafe/wellness partnerships at **$0 paid ad spend**.
 - **Mission delivered:** **100% of net profits** reinvested into the Buerk Center to fund future student founders.
+
+![Brand kit and label prototypes production](./_assets/popup.jpg)
 
 ## Takeaways & Next Steps
 
