@@ -23,6 +23,8 @@ Each book is rated out of 5:
 5 - One of the best I’ve read \
 r - reread
 
+![Visual metaphor that reading influences worldview](./_assets/books.jpg)
+
 Reflections I had while compiling:
 - I read mostly fiction when I was younger without a certain agenda. Today I mostly read nonfiction for a particular goal: to build expertise, challenge my perspective or understand someone’s thinking.
 - Now I read in smaller portions. 30 minutes here and there, compared to hours at a time when I was younger.
@@ -66,8 +68,6 @@ The first book that drew visuals in my mind while reading. The vivid dialogue an
 ### The Giving Tree – Shel Silverstein
 Age when read: 5 (probably)
 Because you love and care, you give. It’s natural to provide for people you’re fond of but is it the same for strangers? This made me reflect what love means at its core and why it’s foundational to what we do. Actions reveal where the heart is. How can I live a life of inspiration, lasting after I go?
-
-![Visual metaphor that reading influences worldview](./_assets/books.jpg)
 
 ## 2026 – 22 years old
 Vibe: The Secrets of Strong Connections in a Lonely World – Adam Grant – 5/5 \
