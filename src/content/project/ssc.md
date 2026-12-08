@@ -3,7 +3,7 @@ title: "Seattle Seasoning Co: record two week breakeven, 100% profits reinvested
 description: "Built brand, packaging, Shopify store, and earned TV PR for a student CPG startup."
 role: "Cofounder, CMO"
 date: 2026-03-01
-stack: ["GTM", "Campaign Strategy", "AI Creative Workflows", "Brand Identity", "Product Design", "CPG Operations"]
+stack: ["GTM", "Campaign Strategy", "AI Creative Workflows", "Brand Identity", "Product Design", "CPG Operations", "Shopify Integrations"]
 liveUrl: "https://www.instagram.com/seattleseasoningco/"
 sourceUrl: "https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3"
 ---
