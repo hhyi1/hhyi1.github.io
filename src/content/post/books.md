@@ -42,7 +42,7 @@ Hope this list inspires your next read. Sorted by most recently read.
 [2022-23 – 18-19 years old](#2022-23--18-19-years-old) \
 [2019-21 – 15-17 years old](#2019-21--15-17-years-old) \
 [2016-18 – 12-14 years old](#2016-18--12-14-years-old) \
-[Before 2016](#before-2016) \
+[Before 2016](#before-2016)
 
 ## The best books I've ever read
 ### Vibe – Adam Grant
@@ -66,6 +66,8 @@ The first book that drew visuals in my mind while reading. The vivid dialogue an
 ### The Giving Tree – Shel Silverstein
 Age when read: 5 (probably)
 Because you love and care, you give. It’s natural to provide for people you’re fond of but is it the same for strangers? This made me reflect what love means at its core and why it’s foundational to what we do. Actions reveal where the heart is. How can I live a life of inspiration, lasting after I go?
+
+![Visual metaphor that reading influences worldview](./_assets/books.jpg)
 
 ## 2026 – 22 years old
 Vibe: The Secrets of Strong Connections in a Lonely World – Adam Grant – 5/5 \
