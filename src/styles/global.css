@@ -841,3 +841,17 @@ ul.work-list a:focus-visible {
 		outline-offset: 3px;
 		border-radius: 3px;
 	}
+
+.post-article img {
+  width: 70%;
+  height: auto;
+  display: block;
+  margin-inline: auto; /* centers the image; delete this line to left-align */
+}
+
+/* Keep full width on small mobile screens so images stay readable */
+@media (max-width: 640px) {
+  .post-article img {
+    width: 100%;
+  }
+}
