@@ -1,5 +1,5 @@
 ---
-title: "Record two week breakeven, 100% profits reinvested"
+title: "🧂Record two week breakeven, 100% profits reinvested"
 description: "Built brand, packaging, Shopify store and earned TV PR for Seattle Seasoning Co, student CPG startup."
 role: "Cofounder, CMO"
 date: 2026-03-01
