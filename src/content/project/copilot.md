@@ -61,7 +61,7 @@ Leading a 5-member engineering team inside volatile Pre-GA environment meant man
 3. **Azure AI Search**: semantic/ontology mapping, multi-signal scoring, gap reporting.
 4. **Copilot Studio**: conversational interface and remediation task generation.
 
-![4-stage Azure pipeline diagram showing automated Azure DevOps Integration](./_assets/capstone-poster.png)
+![4-stage Azure pipeline diagram showing automated Azure DevOps Integration](./_assets/copilot-poster.png)
 
 **Why BERTScore + cosine similarity and limitations:**
 Subjective LLM justifications do not survive audit scrutiny. I researched and built a reproducible scoring layer combining **BERTScore** (contextual token alignment) and **cosine similarity** (embedding proximity) for every requirement-to-control match.
