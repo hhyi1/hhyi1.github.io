@@ -9,19 +9,19 @@ Close your eyes for a second and recall the last time you ate at a nice restaura
 
 Before your food arrives, the room already sets the pace. Warm amber glow illuminating each table instead of harsh LED lights. Low music beneath the hum of conversation: lively enough to feel energy, quiet enough that you never raise your voice. Weight of silverware, a server who refills your glass and steps back, the bill tucked into a leather folder at the end.
 
-None of that happened by accident. Stripped of those choices dinner is just calories on a plate.
+None of that happened by accident. Stripped of those choices, dinner is just calories on a plate.
 
-In *Designing Experiences* Rossman & Duerden break an *experiencescape* into six parts: **people, place, objects, rules, relationships, blocking** (sequence of how people move through a space).
+In *Designing Experiences*, Rossman & Duerden break an *experiencescape* into six parts: **people, place, objects, rules, relationships, blocking** (how people move through a space).
 
 Once you name those six parts, experience design stops sounding abstract. It's a **system.**
 
-Every product workflow, retail popup, client workshop, engineering sprint runs on the same concepts: who's involved, what tools are available, which rules govern decisions and where handoffs breakdown. Most teams optimize for output (shipped features, finished slides, closed tickets) and leave the actual experience to default. When I step into an unfamiliar problem, I look at the WHOLE SYSTEM through the person standing on the other side of it.
+Every product workflow, retail popup, client workshop, engineering sprint runs on the same concepts: who's involved, what tools are available, which rules govern decisions and where handoffs breakdown. Most teams optimize for output (shipped features, finished slides, closed tickets) but leave the actual experience to default. When I step into an unfamiliar problem, I look at the WHOLE SYSTEM through the person standing on the other side of it.
 
 It comes naturally in a dining room. Here's how the same lens looks like when financial regulation, tight margins or zero domain expertise are on the line.
 
 ---
 
-## 1. Enterprise Product & Delivery: Shaping both sides of the build
+## 1. Enterprise Product & Delivery: shaping both sides of the build
 *Technical Product & Project Manager | [Compliance Copilot](/project/compliance-copilot/)*
 
 In enterprise work you rarely design for one audience.
@@ -36,7 +36,7 @@ That changed what we built. Rather than optimizing for automated signoff we desi
 
 Building inside an alpha environment, platform limits and access issues repeatedly stalled sprints. As project manager I treated our engineering workflow as its own system to protect. I absorbed meeting coordination and access blockers so engineers could spend their energy building. When native token limits broke manual document uploads, I cut lower priority chat features so the team had capacity to build an automated ingestion pipeline instead.
 
-Every teammate was picked for a distinct specialty. We didn't have to be in agreement, just in **alignment on purpose** with room to execute. Truthfully I was still learning and made mistakes along the way. That's why it caught me off guard when our most analytical developer said at the last team sync ***"Hannah, we couldn't have done this without you. I think you'll make a good PM."***
+Every teammate was picked for a distinct specialty. **We didn't have to be in agreement, just alignment on purpose with room to execute.** Truthfully I was still learning and made mistakes along the way. That's why it caught me off guard when our most analytical developer said at the last team sync ***"Hannah, we couldn't have done this without you. I think you'll make a good PM."***
 
 ---
 
@@ -51,9 +51,9 @@ Instead of guessing behind screens we sold in person at local popups and wellnes
 
 I also looked closely at how customers experienced our constraints. Being students with limited resources looked like a credibility gap until I reframed it as our differentiator. We committed 100% of net profits back into funding future student founders and carried that story consistently across packaging, selling, retail pitches and press outreach.
 
-Leading with that story earned a live feature on [KING 5 News](https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3), driving a surge in sales that brought breakeven in 14 days alongside retail replacement in University of Washington Bookstores. SELLING THE STORY instead of the product turned BUYERS INTO ADVOCATES:
-- *"I haven't been to the park in 10 years even though I live by but came just for you guys."* (popup customer)
-- *"I've been stalking your Instagram looking to get more."* (returning customer)
+Leading with that story earned a live feature on [KING 5 News](https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3), driving a surge in sales that brought breakeven in 14 days alongside retail replacement in University of Washington Bookstores. **Selling the story instead of the product turned buyers into advocates:**
+- 🧓🏼 *"I haven't been to the park in 10 years even though I live by but came just for you guys."* (popup customer)
+- 👩🏽‍🦱 *"I've been stalking your Instagram looking to get more."* (returning customer)
 ---
 
 ## 3. Operations: Looking a little longer
@@ -67,13 +67,13 @@ One afternoon I assisted the optometrist: queuing patients, cleaning eyelids, pr
 
 So I started drawing the eyes on the charts while patients waited in line.
 
-Later when I rotated to dental, I looked for the same kind of friction and prepped basic instrument trays before patients sat down. Neither fix required clinical training. It only took changing the *objects* and *blocking* before the doctor was ready. At the end of the week the doctors told us their units moved faster and HELPED MORE PATIENTS with those minutes back to explain more thoroughly.
+Later when I rotated to dental, I looked for the same kind of friction and prepped basic instrument trays before patients sat down. Neither fix required clinical training. It only took changing the *objects* and *blocking* before the doctor was ready. At the end of the week the doctors told us their units moved faster and **helped more patients with those minutes back to explain more thoroughly.**
 
 I have no medical background. Looking a little longer was the contribution.
 
 ---
 
-## The lens I bring into any room
+## The lens I bring into any room 👀
 
 Whatever the problem, I start with THREE QUESTIONS:
 
