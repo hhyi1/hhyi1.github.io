@@ -17,7 +17,7 @@ Once you name those six parts, experience design stops sounding abstract. It's a
 
 Every product workflow, retail popup, client workshop, engineering sprint runs on the same concepts: who's involved, what tools are available, which rules govern decisions and where handoffs breakdown. Most teams optimize for output (shipped features, finished slides, closed tickets) but leave the actual experience to default. When I step into an unfamiliar problem, I look at the WHOLE SYSTEM through the person standing on the other side of it.
 
-It comes naturally in a dining room. Here's how the same lens looks like when financial regulation, tight margins or zero domain expertise are on the line.
+That's easy to see in a restaurant. Here's what it looks like in regulatory AI, $0 ad launch and a medical clinic.
 
 ---
 
@@ -45,15 +45,15 @@ Every teammate was picked for a distinct specialty. **We didn't have to be in ag
 
 Experience design applies when you strip away enterprise resources and try to sell something people have never heard of.
 
-With five cofounders I launched a physical CPG brand selling $10 nutritional yeast ("nooch") seasonings on a fixed 6 month runway. Our constraints were tough: thin margins, zero ad budget, no CPG track record and unfamiliar ingredient.
+With five cofounders I launched a physical CPG brand selling $10 nutritional yeast (nooch) seasonings on a fixed 6 month runway. Our constraints were tough: thin margins, zero ad budget, no CPG track record and unfamiliar ingredient.
 
-Instead of guessing behind screens we sold in person at local popups and wellness events, handing out popcorn samples seasoned with our product for customers to directly experience it on the spot. Every conversation doubled as UX research. Listening to where shoppers still hestitated (*"What actually is nutritional yeast? What else do I use it on besides popcorn?"*) shaped our packaging copy, sampling pitch, upcoming campaigns.
+Instead of guessing behind screens we sold in person at local popups and wellness events, handing out popcorn samples seasoned with our product for customers to directly experience it on the spot. Every conversation doubled as UX research. Listening to where shoppers still hesitated (*"What's nooch? What else do I use it on besides popcorn?"*) shaped our packaging copy, sampling pitch, social media campaigns.
 
 I also looked closely at how customers experienced our constraints. Being students with limited resources looked like a credibility gap until I reframed it as our differentiator. We committed 100% of net profits back into funding future student founders and carried that story consistently across packaging, selling, retail pitches and press outreach.
 
 Leading with that story earned a live feature on [KING 5 News](https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3), driving a surge in sales that brought breakeven in 14 days alongside retail replacement in University of Washington Bookstores. **Selling the story instead of the product turned buyers into advocates:**
-- 🧓🏼 *"I haven't been to the park in 10 years even though I live by but came just for you guys."* (popup customer)
-- 👩🏽‍🦱 *"I've been stalking your Instagram looking to get more."* (returning customer)
+- *"I haven't been to the park in 10 years even though I live by but came just for you guys."* (popup customer)
+- *"I've been stalking your Instagram looking to get more."* (returning customer)
 ---
 
 ## 3. Operations: Looking a little longer
@@ -67,7 +67,7 @@ One afternoon I assisted the optometrist: queuing patients, cleaning eyelids, pr
 
 So I started drawing the eyes on the charts while patients waited in line.
 
-Later when I rotated to dental, I looked for the same kind of friction and prepped basic instrument trays before patients sat down. Neither fix required clinical training. It only took changing the *objects* and *blocking* before the doctor was ready. At the end of the week the doctors told us their units moved faster and **helped more patients with those minutes back to explain more thoroughly.**
+Later when I rotated to dental, I looked for the same kind of friction and prepped basic instrument trays before patients sat down. Neither fix required clinical training. It only took changing the *objects* and *blocking* before the doctor was ready. At the end of the week the doctors told us their units moved faster and **helped more patients** with those minutes back to explain more thoroughly.
 
 I have no medical background. Looking a little longer was the contribution.
 
@@ -75,13 +75,13 @@ I have no medical background. Looking a little longer was the contribution.
 
 ## The lens I bring into any room
 
-Whatever the problem, I start with THREE QUESTIONS:
+Whatever the problem, I start with three questions:
 
 1. **Where does someone hesitate, repeat work or lose trust?**
 2. **Which part of the system (people, tools, rules, handoffs) is causing it?**
 3. **What changes if we redesign that moment on purpose?**
 
-Once you start seeing this architecture the question shifts. Less *"What am I delivering?"*, more *"What's it like to be on the other side of this?"*
+Once you start seeing this architecture the question shifts. Less *"What am I delivering?"* more *"What's it like to be on the other side of this?"*
 
 Experiences are happening either way. We can leave them to default or design them on purpose.
 
