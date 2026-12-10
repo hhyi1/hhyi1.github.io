@@ -59,7 +59,7 @@ Leading with that story earned a live feature on [KING 5 News](https://www.king5
 ## 3. Operations: Looking a little longer
 *Medical volunteering | Asunción, Paraguay*
 
-What happens when you strip away product, budget- even domain expertise?
+What happens when you strip away product and budget- even domain expertise?
 
 During a week assisting a medical outreach team of current doctors + volunteers in Asunción, most volunteers gravitated toward dental because it looked exciting that's where the action was. After noticing I adapted quickly, my team lead started plugging me into wherever bottlenecks opened up.
 
