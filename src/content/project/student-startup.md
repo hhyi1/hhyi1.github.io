@@ -72,7 +72,7 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 - **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, local cafe/wellness partnerships at **$0 paid ad spend**.
 - **Mission delivered:** **100% of net profits** reinvested into Buerk Center to fund future student founders.
 
-## Customer testimonies:
+## Customer Testimonies
 > "I haven't been to the park in 10 years even though I live by but came just for you guys." (popup customer)
 
 > "I've been stalking your Instagram looking to get more." (returning customer)
