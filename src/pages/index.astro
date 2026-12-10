@@ -40,7 +40,7 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 					"@type": "ListItem",
 					position: 2,
 					name: "Projects",
-					item: siteUrl("/projects"),
+					item: siteUrl("/showcase"),
 				},
 				{
 					"@type": "ListItem",
@@ -117,12 +117,12 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 
 	{projects.length > 0 && (
 		<section class="work" aria-labelledby="work-label">
-			<div class="section-label" id="work-label">Projects</div>
+			<div class="section-label" id="work-label">Showcase</div>
 			<ul class="work-list">
 			{
         projects.map((project) => (
           <li>
-            <a href={withBase(`/projects/${project.id}/`)}>
+            <a href={withBase(`/showcase/${project.id}/`)}>
               <div class="head">
                 <span class="name">{project.data.title}</span>
                 <span class="stack">{project.data.stack.join(" · ")}</span>
