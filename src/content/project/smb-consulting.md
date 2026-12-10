@@ -53,11 +53,11 @@ After live demos with both finalists, we compared total annual cost and labor sa
 
 ## Results & Impact
 
-- Projected 30% efficiency gain and ~20 hr/month ($6K/yr) in manual mockup labor by cutting email back and forth.
+- Projected 30% efficiency gain and 20 hr/month ($6K/yr) in manual mockup labor by cutting email back and forth.
 - Positive client reaction: *"I wish I could hire all of you guys to help with implementation!"*
 - Recognition: Awarded the **HPE Force for Good Certificate of Project Completion**.
 
-<!-- Visual: HPE Force for Good Certificate of Project Completion -->
+![HPE Force for Good Certificate of Project Completion](./_assets/hpcert.jpg)
 
 ## Takeaways & Next Steps
 
