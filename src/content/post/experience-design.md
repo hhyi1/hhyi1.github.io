@@ -69,7 +69,7 @@ So I started drawing the eyes on the charts while patients waited in line.
 
 Later when I rotated to dental, I looked for the same kind of friction and prepped basic instrument trays before patients sat down. Neither fix required clinical training. It only took changing the *objects* and *blocking* before the doctor was ready. At the end of the week the doctors told us their units moved faster and HELPED MORE PATIENTS with those minutes back to explain more thoroughly.
 
-I have no medical background. **Looking a little longer** was the contribution.
+I have no medical background. Looking a little longer was the contribution.
 
 ---
 
