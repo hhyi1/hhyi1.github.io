@@ -74,10 +74,10 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 
 ## Takeaways & Next Steps
 
-### What worked
-- **AI compresses creative overhead:** Automating copy, ideation, and product visuals eliminated agency spend and freed time for physical work AI can't do: packaging tests, production runs, and face to face selling.
+### Lessons learned
+- **AI compresses creative overhead:** Brainstorming copy, ideation, product visuals reduced spending and freed time for physical work: testing labels, production runs, f2f selling.
 - **Mission + community outperform early paid ads:** Profit reinvestment gave TV producers a real news hook, while local popups put shakers directly into target buyers' hands for $0.
-- **In person sales = free UX research:** Watching shoppers react to "nooch" directly shaped our product education copy, Reel hooks and seasonal bundle framing.
+- **In person sales = free UX research:** Watching shoppers react to "nooch" shaped marketing campaigns + product iteration.
 
 ### How I'd scale it next
 - **Build a wholesale pipeline:** Transition production to a regional copacker and scale wholesale: prove velocity in indie grocers, then regional chains, then bulk buyers like Costco.
