@@ -26,7 +26,7 @@ It comes naturally in a dining room. Here's how the same lens looks like when fi
 
 In enterprise work you rarely design for one audience.
 
-On a 6 month Microsoft sponsored capstone I managed product and delivery on a five person team building an AI compliance tool to map EU DORA and UK SS6/24 regulations against internal security controls. In my seat I stood between three realities: business goals, compliance reviewers and engineers.
+On a six month Microsoft sponsored capstone I managed product and delivery on a five-person team building an AI compliance tool to map EU DORA and UK SS6/24 regulations against internal security controls. In my seat I stood between 3 realities: business goals, compliance reviewers and engineers.
 
 **First, user experience.** The initial brief framed the problem around speed: automating slow manual review work. Digging into regulatory text and testing early prototypes with practitioners revealed a sharper risk. Under direct financial oversight, a confident looking AI summary that misses a single obligation creates dangerous false assurance. When we watched reviewers use the prototype, they didn't browse full mappings. They questioned: *"What's the gap?"*
 
