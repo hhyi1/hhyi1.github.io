@@ -73,7 +73,7 @@ I have no medical background. Looking a little longer was the contribution.
 
 ---
 
-## The lens I bring into any room
+## The lens I bring into any room 👀
 
 Whatever the problem, I start with three questions:
 
