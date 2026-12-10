@@ -69,6 +69,7 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 			{profile?.email && (
 				<>
 					<a href={`mailto:${profile.email}`}>Email</a>
+          <span class="sep">·</span>
 				</>
 			)}
       <span>Seattle, WA</span>
