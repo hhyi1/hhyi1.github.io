@@ -66,16 +66,15 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 </div>
 
 ## Results & Impact
+### Customer Testimonies
+> "I haven't been to the park in 10 years even though I live by but came just for you guys." (popup customer)
+
+> "I've been stalking your Instagram looking to get more." (returning customer)
 
 - **Cohort record:** First startup in program history to reach breakeven in **14 days** closing at **\$3.6K in sales** on \$10 units.
 - **Multichannel fulfillment:** **200+ orders** produced in house across D2C/local popups/official **UW Bookstores** retail.
 - **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, local cafe/wellness partnerships at **$0 paid ad spend**.
 - **Mission delivered:** **100% of net profits** reinvested into Buerk Center to fund future student founders.
-
-## Customer Testimonies
-> "I haven't been to the park in 10 years even though I live by but came just for you guys." (popup customer)
-
-> "I've been stalking your Instagram looking to get more." (returning customer)
 
 ## Takeaways & Next Steps
 
