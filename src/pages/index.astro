@@ -54,15 +54,15 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 	<section class="hero">
 		<p>{siteConfig.description}</p>
 		<div class="socials">
-			{profile?.github && (
-				<>
-					<a href={profile.github} rel="noreferrer" target="_blank">GitHub</a>
-					<span class="sep">·</span>
-				</>
-			)}
 			{profile?.linkedin && (
 				<>
 					<a href={profile.linkedin} rel="noreferrer" target="_blank">LinkedIn</a>
+					<span class="sep">·</span>
+				</>
+			)}
+      {profile?.github && (
+				<>
+					<a href={profile.github} rel="noreferrer" target="_blank">GitHub</a>
 					<span class="sep">·</span>
 				</>
 			)}
