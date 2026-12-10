@@ -52,8 +52,8 @@ Instead of guessing behind screens we sold in person at local popups and wellnes
 I also looked closely at how customers experienced our constraints. Being students with limited resources looked like a credibility gap until I reframed it as our differentiator. We committed 100% of net profits back into funding future student founders and carried that story consistently across packaging, selling, retail pitches and press outreach.
 
 Leading with that story earned a live feature on [KING 5 News](https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3), driving a surge in sales that brought breakeven in 14 days alongside retail replacement in University of Washington Bookstores. SELLING THE STORY instead of the product turned BUYERS INTO ADVOCATES:
-- **popup customer:** *"I haven't been to the park in 10 years even though I live by but came just for you guys."*
-- **returning customer:** *"I've been stalking your Instagram looking to get more."*
+- popup customer: *"I haven't been to the park in 10 years even though I live by but came just for you guys."*
+- returning customer: *"I've been stalking your Instagram looking to get more."*
 ---
 
 ## 3. Operations: Looking a little longer
