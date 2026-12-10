@@ -67,21 +67,25 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 
 ## Results & Impact
 
-- **Cohort record:** First startup in program history to reach breakeven in **14 days**, closing at **\$3.6K in sales** on \$10 units.
-- **Omnichannel fulfillment:** **200+ orders** produced in house across D2C, local popups, and official **UW Bookstores** retail placement.
-- **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, and local cafe/wellness partnerships at **$0 paid ad spend**.
-- **Mission delivered:** **100% of net profits** reinvested into the Buerk Center to fund future student founders.
+- **Cohort record:** First startup in program history to reach breakeven in **14 days** closing at **\$3.6K in sales** on \$10 units.
+- **Multichannel fulfillment:** **200+ orders** produced in house across D2C/local popups/official **UW Bookstores** retail.
+- **High ROI earned reach:** Live **KING 5 News** feature, **2K organic Reel views**, local cafe/wellness partnerships at **$0 paid ad spend**.
+- **Mission delivered:** **100% of net profits** reinvested into Buerk Center to fund future student founders.
+
+## Customer testimonies:
+> "I haven't been to the park in 10 years even though I live by but came just for you guys." (popup customer)
+> "I've been stalking your Instagram looking to get more." (returning customer)
 
 ## Takeaways & Next Steps
 
 ### Lessons learned
-- **AI compresses creative overhead:** Brainstorming copy, ideation, product visuals reduced spending and freed time for physical work: testing labels, production runs, f2f selling.
-- **Mission + community outperform early paid ads:** Profit reinvestment gave TV producers a real news hook, while local popups put shakers directly into target buyers' hands for $0.
-- **In person sales = free UX research:** Watching shoppers react to "nooch" shaped marketing campaigns + product iteration.
+- **Selling the story instead of the product turns buyers into advocates.**
+- AI compresses creative overhead.
+- In person sales = free UX research.
 
 ### How I'd scale it next
-- **Build a wholesale pipeline:** Transition production to a regional copacker and scale wholesale: prove velocity in indie grocers, then regional chains, then bulk buyers like Costco.
-- **Move AI upstream into GTM:** Tier regional retail targets, stress test wholesale margin floors before pitching, and tailor buyer outreach around local press.
+- Build wholesale pipeline- regional copacker and scale wholesale.
+- Move AI into GTM- tier regional retail targets, stress test wholesale margin floors, tailor buyer outreach.
   
 ![Brand kit and label prototypes production](./_assets/team.jpg)
-seasoning founders, the dream team🧂 
+seasoning founders, the dream team.
