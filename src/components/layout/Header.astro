@@ -1,5 +1,5 @@
 ---
-import { showcase } from "@/data/showcase";
+import { projects } from "@/data/projects";
 import { menuLinks, siteConfig } from "@/site-config";
 import { withBase } from "@/utils/path";
 import ThemeToggle from "../ThemeToggle.astro";
@@ -7,7 +7,7 @@ import ThemeToggle from "../ThemeToggle.astro";
 const url = new URL(Astro.request.url);
 
 const visibleMenuLinks = menuLinks.filter((link) => {
-	if (link.path === "/showcase/" && showcase.length === 0) return false;
+	if (link.path === "/projects/" && projects.length === 0) return false;
 	return true;
 });
 
