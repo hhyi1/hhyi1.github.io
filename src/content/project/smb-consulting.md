@@ -53,14 +53,14 @@ After live demos with both finalists, we compared total annual cost and labor sa
 
 ## Results & Impact
 
-- **Projected savings:** Modeled a **30% efficiency gain** and **~20 hours/month saved** ($6K/yr) in manual mockup labor by cutting email back and forth.
-- **Client reaction:** After our final pitch, founder announced: *"I wish I could hire all of you guys to help with implementation!"*
-- **Recognition:** Awarded the **HPE Force for Good Certificate of Project Completion**.
+- Projected 30% efficiency gain and ~20 hr/month ($6K/yr) in manual mockup labor by cutting email back and forth.
+- Positive client reaction: *"I wish I could hire all of you guys to help with implementation!"*
+- Recognition: Awarded the **HPE Force for Good Certificate of Project Completion**.
 
 <!-- Visual: HPE Force for Good Certificate of Project Completion -->
 
 ## Takeaways & Next Steps
 
-- **Talk to a real person:** One call with Kickflip's Sales Director surfaced hidden dev costs before the client spent anything.
-- **Pushback on scope early:** Steering client away from AI chatbot > actual order bottleneck turned vague wish into clear business case.
-- **Next step:** Build custom jersey inside Kickflip/Zakeke trial and observe coaches place test order before migrating full catalog or automating Zoho CRM.
+- Talk to a real person- one call with Kickflip's Sales Director surfaced hidden dev costs before the client spent anything.
+- Pushback scope early- Steering client away from AI chatbot > actual order bottleneck turned vague wish into clear business case.
+- Next step- build custom jersey inside Kickflip/Zakeke trial and observe customers placing test order before migrating full catalog.
