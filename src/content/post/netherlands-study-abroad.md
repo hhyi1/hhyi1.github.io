@@ -10,7 +10,7 @@ Our classroom in Amsterdam made that question easier to ask. Instead of fluoresc
 
 Before this trip I treated galleries, libraries, archives, museums (GLAM) as fixed categories like breakfast and lunch. In reality they represent competing relationships to access and truth. Is an object meant to be used or preserved? When you digitize a medieval manuscript is it a copy, translation or betrayal? Every institution is stuck solving the same paradox between living *culture* and controlled *cultural heritage*: how do you preserve something without sanitizing it?
 
-The best answer I observed wasn't preservation. It was displacement. Taking what works in one setting and transplanting it somewhere unexpected.
+The best answer I observed wasn't preservation. It was **displacement**. Taking what works in one setting and transplanting it somewhere unexpected.
 
 Librarian Audrey Barbakoff noticed commuters had 30 minutes of idle time on water so she started *Ferry Tales*, a floating book club (literally). To pull it off she had to negotiate with transit authorities and library boards to effectively redefine where a library even exists. *That's not even a librarian's job.* Ask yourself: *Who wrote the job description in the first place?*
 
