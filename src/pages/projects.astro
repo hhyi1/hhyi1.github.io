@@ -40,7 +40,7 @@ const projects = (await getCollection("project", ({ data }) => !data.draft))
 			{
 				projects.map((project) => (
 					<li>
-						<a href={withBase(`/showcase/${project.id}/`)}>
+						<a href={withBase(`/projects/${project.id}/`)}>
             <div class="head">
               <span class="name">{project.data.title}</span>
               <span class="stack">{project.data.stack.join(" · ")}</span>
