@@ -3,7 +3,7 @@ title: "Regulatory gap review cut from 2 weeks to hours"
 description: "Led Microsoft capstone building fail closed compliance mapping across 400+ pages of EU DORA & UK SS6/24."
 role: "Technical Product & Project Manager"
 date: 2026-06-01
-stack: ["product-management", "project-management", "Azure DevOps", "Azure Data Factory", "Copilot", "GRC"]
+stack: ["Azure DevOps", "Product Management", "Project Management", "Systems Thinking", "Copilot", "GRC"]
 liveUrl: "https://drive.google.com/file/d/1R8snGR0M1wHEIbQpzP1TNV-3hik3KVt7/view?usp=sharing"
 sourceUrl: "https://drive.google.com/file/d/1n8HwPXjtuUaAIGwOpHZ5nd9Rr32BbTVN/view?usp=sharing"
 ---
