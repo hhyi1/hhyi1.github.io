@@ -36,7 +36,7 @@ That changed what we built. Rather than optimizing for automated signoff we desi
 
 Building inside an alpha environment, platform limits and access issues repeatedly stalled sprints. As project manager I treated our engineering workflow as its own system to protect. I absorbed meeting coordination and access blockers so engineers could spend their energy building. When native token limits broke manual document uploads, I cut lower priority chat features so the team had capacity to build an automated ingestion pipeline instead.
 
-Every teammate was picked for a distinct specialty. We didn't have to be in agreement, just in ALIGNMENT ON PURPOSE with room to execute. Truthfully I was still learning and made mistakes along the way. That's why it caught me off guard when our most analytical developer said at the last team sync ***"Hannah, we couldn't have done this without you. I think you'll make a good PM."***
+Every teammate was picked for a distinct specialty. We didn't have to be in agreement, just in **alignment on purpose** with room to execute. Truthfully I was still learning and made mistakes along the way. That's why it caught me off guard when our most analytical developer said at the last team sync ***"Hannah, we couldn't have done this without you. I think you'll make a good PM."***
 
 ---
 
