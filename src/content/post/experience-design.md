@@ -73,7 +73,7 @@ I have no medical background. Looking a little longer was the contribution.
 
 ---
 
-## The lens I bring into any room 👀
+## The lens I bring into any room
 
 Whatever the problem, I start with THREE QUESTIONS:
 
@@ -81,7 +81,7 @@ Whatever the problem, I start with THREE QUESTIONS:
 2. **Which part of the system (people, tools, rules, handoffs) is causing it?**
 3. **What changes if we redesign that moment on purpose?**
 
-Once you start seeing this architecture the question shifts. Less *"What am I delivering?"* More *"What is it like to be on the other side of this?"*
+Once you start seeing this architecture the question shifts. Less *"What am I delivering?"*, more *"What's it like to be on the other side of this?"*
 
 Experiences are happening either way. We can leave them to default or design them on purpose.
 
