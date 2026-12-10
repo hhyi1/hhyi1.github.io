@@ -14,7 +14,7 @@ As Cofounder & CMO of **Seattle Seasoning Co.**, I pitched investors for seed fu
 
 - **Context:** Six person startup built inside the two quarter *Creating a Company* program (UW Foster School of Business), backed by upfront investor pitches.
 - **Product:** Two $10 vegan, gluten free nutritional yeast shakers, *Northwest Nooch* (smoky) and *Rainy Day Ranch*, delivering plant based protein, iron, and flavor.
-- **Constraints:** Fixed six month runway (Sep 2025 to Mar 2026), tight seed capital, no prior CPG experience, and full WA State food safety licensing. *(Shopify storefront closed upon planned exit, archived via [KING 5 News](https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3) and [@seattleseasoningco](https://www.instagram.com/seattleseasoningco/).)*
+- **Constraints:** Fixed six month runway (Sep 2025 to Mar 2026), tight seed capital, no CPG experience, and full WA State food safety licensing. *(Shopify storefront closed upon planned exit, archived via [KING 5 News](https://www.king5.com/article/money/business/small-business/uw-students-launch-seattle-seasoning-co-with-all-proceeds-benefiting-future-entrepreneurs/281-28191a08-ee01-40b5-9d2f-1d72f05d3dc3) and [@seattleseasoningco](https://www.instagram.com/seattleseasoningco/).)*
 
 ## Challenge
 
@@ -35,7 +35,6 @@ I built the visual identity, brand kit, and **Shopify storefront** around Pacifi
 
 ![Brand kit and label prototypes production](./_assets/brand.jpg)
 ![Brand kit and label prototypes production](./_assets/print2.jpg)
-![Brand kit and label prototypes production](./_assets/label.jpg)
 
 ### 2. Four Organic Campaigns, Short Form Video & Earned TV PR
 
@@ -47,11 +46,6 @@ Alongside launching our LinkedIn and Instagram (`@seattleseasoningco`), I ran **
 4. **Valentine's Day Special Edition (*"Smooch & Nooch"*):** Lifted average order value with a limited edition two bottle gift bundle finished with custom heart themed logo stickers.
 
 - **Earned TV PR & short form video:** I pitched local broadcast desks on our combination of student founders, local flavor, and 100% profit reinvestment, securing a live **KING 5 News** segment (Jan 17, 2026) at $0 media spend. To extend its shelf life, I filmed and edited **3 Instagram Reels** covering popups and the broadcast, generating **2K organic views**.
-
-### 3. Licensed In House Production & Retail Fulfillment
-
-Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
-
 ![Brand kit and label prototypes production](./_assets/news.jpg)
 
 <div class="media-row">
@@ -61,6 +55,13 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 <video controls playsinline>
   <source src="/media/demo.mp4" type="video/mp4" />
 </video>
+
+### 3. Licensed In House Production & Retail Fulfillment
+
+Copacker minimums would have pushed breakeven past our six month clock. Operating under a **certified Washington State food license**, we ran monthly in house spice blending, bottling, and labeling sprints. Tight cost control across ingredients, packaging, and organic distribution protected $10 unit margins across direct, popup, and **UW Bookstores** channels.
+
+![Brand kit and label prototypes production](./_assets/label.jpg)
+![Boxes of packaged orders ready to ship](./_assets/orders.jpg)
 
 </div>
 
