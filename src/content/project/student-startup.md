@@ -74,6 +74,7 @@ Copacker minimums would have pushed breakeven past our six month clock. Operatin
 
 ## Customer testimonies:
 > "I haven't been to the park in 10 years even though I live by but came just for you guys." (popup customer)
+
 > "I've been stalking your Instagram looking to get more." (returning customer)
 
 ## Takeaways & Next Steps
