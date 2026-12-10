@@ -3,7 +3,7 @@ title: "30% projected efficiency gain in custom Shopify orders"
 description: "HPE Force for Good engagement: vetted Shopify customization vendors and built rollout roadmap for California youth athletics brand."
 role: "Technology Consultant"
 date: 2024-06-03
-stack: ["consulting", "Vendor Due Diligence", "Ecommerce Strategy", "Shopify Integrations", "Workflow Analysis", "ROI Modeling"]
+stack: ["Vendor Due Diligence", "Ecommerce Strategy", "Shopify Integrations", "Workflow Analysis", "ROI Modeling", "Consulting"]
 ---
 
 As a Technology Consultant through **HPE Force for Good** and UW Foster School of Business, I partnered with four teammates to fix a custom team ordering bottleneck for a California based women owned youth athletics ecommerce brand. I led technical vendor due diligence for finalist **Kickflip** (running a live product discovery call and ongoing email vetting with its Sales Director) and coauthored an **18 page assessment and executive pitch** projecting **30% efficiency gain**.
