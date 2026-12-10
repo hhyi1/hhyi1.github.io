@@ -81,9 +81,9 @@ Whatever the problem, I start with THREE QUESTIONS:
 2. **Which part of the system (people, tools, rules, handoffs) is causing it?**
 3. **What changes if we redesign that moment on purpose?**
 
-Once you start seeing this hidden architecture the question shifts. You stop asking only *"What am I delivering?"* and ask *"What is it like to be on the other side of this?"*
+Once you start seeing this architecture the question shifts. Less *"What am I delivering?"* More *"What is it like to be on the other side of this?"*
 
-Because experiences are happening either way. We can leave them to default OR design them on purpose.
+Experiences are happening either way. We can leave them to default or design them on purpose.
 
 ---
 
