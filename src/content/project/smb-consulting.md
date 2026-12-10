@@ -61,6 +61,6 @@ After live demos with both finalists, we compared total annual cost and labor sa
 
 ## Takeaways & Next Steps
 
-- **Talk to sales reps, not landing pages:** One call with Kickflip's Sales Director surfaced the hidden dev cost behind an "Inquire" flow and the real PNG prep effort before the client spent a dollar.
-- **Push back on shiny scope early:** Steering the client away from an AI chatbot toward its actual 11 step order bottleneck turned a vague tech wish list into a clear business case.
-- **Next step I'd run:** Build one custom jersey inside Kickflip's free sandbox or Zakeke's 14 day trial and watch five team moms place a test order before migrating the full catalog or automating Zoho CRM sync.
+- **Talk to a real person:** One call with Kickflip's Sales Director surfaced hidden dev costs before the client spent anything.
+- **Pushback on scope early:** Steering client away from AI chatbot > actual order bottleneck turned vague wish into clear business case.
+- **Next step:** Build custom jersey inside Kickflip/Zakeke trial and observe coaches place test order before migrating full catalog or automating Zoho CRM.
