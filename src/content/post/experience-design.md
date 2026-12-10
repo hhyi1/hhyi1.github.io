@@ -7,7 +7,7 @@ tags: ["systems-thinking", "experience-design", "workflow-analysis"]
 
 Close your eyes for a second and recall the last time you ate at a nice restaurant.
 
-Before your food arrives, the room already sets the pace. Warm amber glow illuminating each table instead of harsh LED lights. Low music beneath the hum of conversation: lively enough to feel energy, quiet enough that you never raise your voice. Weight of silverware, a server who refills your glass and steps back in rhythm, bill tucked into a leather folder at the end.
+Before your food arrives, the room already sets the pace. Warm amber glow illuminating each table instead of harsh LED lights. Low music beneath the hum of conversation: lively enough to feel energy, quiet enough that you never raise your voice. Weight of silverware, a server who refills your glass and steps back, the bill tucked into a leather folder at the end.
 
 None of that happened by accident. Stripped of those choices dinner is just calories on a plate.
 
