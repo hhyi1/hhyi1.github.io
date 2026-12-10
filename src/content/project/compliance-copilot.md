@@ -103,19 +103,18 @@ After our demo feedback session, engineers and I documented the four structural 
 
 ## Takeaways & Next Steps
 
-### What surprised me
+### Lessons learned
 
-- **Orchestration defines system truth.** Execution cutoffs and token limits dictate what evidence an agent sees. Outputs are bounded by pipeline execution not data availability.
-- **Precision measures wrong answers, recall measures missed obligations.** Only one of those turns into a regulatory finding.
-- **The document that doesn't decay.** Point-in-time readiness assessment rots within a quarter, leaked a year later, most gaps are fixed. Continuously updated coverage map removes that decay creating a permanently current inventory of every place an org can't prove compliance. Also a live adversary target list and discoverable legal artifact. Classification, access control, retention, legal counsel review must be settled before a pilot starts, not after.
+- Orchestration defines system truth. Execution cutoffs and token limits bound agent outputs by pipeline constraints not data availability.
+- Precision catches false alarms, recall catches missed obligations and only missed obligations trigger regulatory findings.
+- Live compliance maps prevent assessment decay but double as adversary target lists and discoverable artifacts. Lock down governance, access, legal review before piloting.
+
 
 ### Next steps
 
-1. **Stateful orchestration & coverage-aware scoring:** Add object level checkpointing and expose processing coverage (`processed objects / total objects`) so partial runs can't emit false completeness signals.
-2. **Practitioner UX v2:** Ship starter prompts, standard-to-regulation reverse lookup, aggregate run score distributions and crossrun diffing based on usability study findings.
-3. **Structured ingestion:** Expand beyond PDFs to web/structured regulatory sources (DORA RTS/ITS, PRA Rulebook, SS7/24) with consistent semantic normalization.
-4. **Empirical score calibration:** Replace heuristic priority weights with weights calibrated against human reviewer signoffs and overrides.
-5. **Audit layer before pilot:** Ship version pinning and tamper evident signoff ledgers prior to running the gated zero-miss historical shadow run.
+- Stateful orchestration & coverage aware scoring- add object level checkpointing and expose processing coverage so partial runs can't emit false completeness signals.
+- Empirical score calibration- replace heuristic priority weights with weights calibrated against human reviewer signoffs and overrides.
+- Audit layer before pilot- ship version pinning and tamper evident signoff ledgers prior to running gated zero-miss historical shadow run.
 
 ---
 
