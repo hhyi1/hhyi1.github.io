@@ -2,7 +2,7 @@
 title: "Institutions are arguments"
 publishDate: 2024-06-17
 description: "What a Dutch hotel lounge, GLAM framework and floating book club taught me about questioning institutional defaults."
-tags: ["systems-thinking", "amsterdam", "design", "institutions"]
+tags: ["systems-thinking", "amsterdam", "institutions"]
 ---
 Put an Informatics undergrad in a room full of Master of Library Science (MLIS) students dissecting the philosophy of institutional memory and you spend the first hour feeling like you started Friends on season five. They brought experience of archives, I brought fresh eyes of a newbie: *Wait, why do we assume that’s true?*
 
