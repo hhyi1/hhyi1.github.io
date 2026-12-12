@@ -65,8 +65,6 @@ Experience design applies internally too. Operating inside a restricted enterpri
 3. **Remediate (`Copilot Studio` + `Azure DevOps`):** Conversational run triggers and automated creation of prioritized, traceable engineering work items.
 4. **Report (`Power BI`):** Dual-view reporting separating an executive compliance readiness summary from engineering remediation tracker.
 
-> *"Hannah, we couldn't have done this without you. I think you'll make a good PM."*  
-> Feedback from our most analytical developer at final team sync:)
 
 ### 3. Practitioner Usability Study to v2 UX backlog
 Usability testing across unassisted prompting, structured JSON readability, score utility exposed three concrete workflow bottlenecks that shaped our prioritized v2 specs:
@@ -89,9 +87,9 @@ An engineer on the team authored and owned a production hardening specification 
 ## Takeaways & Next steps
 
 ### Lessons learned
-- Orchestration defines system truth. Ingestion chunking and token ceilings constrain agent outputs more than raw model capability.
-- Recall beats precision in regulated domains. False positive cost reviewer minutes, missed obligations trigger examiner findings.
-- Compliance maps prevent assessment decay but double as adversary target lists and discoverable artifacts. Governance, strict access control and legal review must come before piloting.
+- **Orchestration defines system truth.** Ingestion chunking and token ceilings constrain agent outputs more than raw model capability.
+- **Recall** beats precision in regulated domains. False positive cost reviewer minutes, missed obligations trigger examiner findings.
+- Compliance maps prevent assessment decay but double as adversary targets and discoverable artifacts. **Governance, strict access control and legal review should coexist early alongside product development**. 
 
 
 ### Recommended next steps
