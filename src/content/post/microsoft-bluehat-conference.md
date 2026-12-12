@@ -42,4 +42,4 @@ Every layer of the stack needs the same shift: stop trusting by default. Require
 
 ![Hannah Yi, UW Informatics Grad at Microsoft BlueHat Conference 2026.](./_assets/bh.jpg)
 
-If you’re tackling agent security or governance right now, tell me what’s breaking in practice. I’d really value hearing how you’re approaching them. [in/hhyi](https://www.linkedin.com/in/hhyi/)
+Tackling agent security or governance? Tell me what’s breaking in practice- I'm all ears. [in/hhyi](https://www.linkedin.com/in/hhyi/)
