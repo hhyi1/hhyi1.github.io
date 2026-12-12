@@ -12,7 +12,7 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	description:
-		"Hannah Yi is a systems thinker with a focus on product strategy, AI workflows and operational clarity. University of Washington Informatics graduate based in Seattle. Previously delivered product and consulting engagements across Microsoft capstone, HPE and consumer startups.",
+		"Hannah Yi is a systems thinker with a focus on product strategy, AI workflows and operational clarity. University of Washington Informatics graduate based in Seattle. Previously worked on product and consulting projects across Microsoft capstone, HPE Force for Good and consumer startups.",
   
 	lang: "en-US",
 	ogLocale: "en_US",
