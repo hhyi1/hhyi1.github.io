@@ -8,12 +8,12 @@ sourceUrl: "https://drive.google.com/file/d/1n8HwPXjtuUaAIGwOpHZ5nd9Rr32BbTVN/vi
 ---
 > **Confidentiality Note:** Private internal security controls, organizational workflows, internal metrics are omitted under NDA. Regulatory analysis uses public EU DORA and UK SS6/24 records and project scope aligns with publicly cleared capstone documentation.
 
-### Summary
+## Summary
 In enterprise AI, you rarely design for one audience. Leading **Project RADAR** over six months, I operated at the intersection of three competing realities: executive compliance goals, practitioner trust, and engineering constraints.
 
 The initial brief framed compliance as a throughput problem: automate slow, manual ticket creation. Primary research into EU and UK financial supervision exposed a sharper failure mode: under direct examiner oversight, an overconfident AI summary that misses one obligation creates internal false assurance. I redirected our product strategy toward a fail-closed agentic pipeline mapping 400+ pages of EU DORA and UK SS6/24 text to security controls at **90% mapping coverage**, projecting first-pass review drops from **1 to 2 weeks down to hours**.
 
-### Ownership & Impact
+## Ownership & Impact
 
 ### What I Owned and Delivered
 - **Product strategy and Reframing:** Shifted roadmap objectives from raw ticket volume to defensible gap surfacing after regulatory analysis and practitioner testing, driving 90% requirement-to-control coverage across 400+ pages of public rulebooks.
@@ -58,7 +58,7 @@ Experience design applies internally too. Operating inside a restricted enterpri
 * **Scope tradeoff:** When native conversational token limits broke manual uploads of 400+ page PDFs, I cut lower-priority chat UX features so engineers had sprint capacity to ship an automated Azure Data Factory ingestion pipeline.
 * **Absorbing overhead:** I owned sponsor escalations, meeting cadence and access unblocking so each team member had clear alignment on purpose and uninterrupted room to execute.
 
-** Four stage pipeline engineering team shipped:**
+**Four stage pipeline engineering team shipped:**
 1. **Ingest (`Azure Data Factory`):** Automated document ingestion, normalization, chunking across dense regulatory PDFs.
 2. **Map and Score (`Azure AI Foundry` + `Azure AI Search`):** Obligation extraction, semantic/ontology mapping, multi-signal gap scoring.
 3. **Remediate (`Copilot Studio` + `Azure DevOps`):** Conversational run triggers and automated creation of prioritized, traceable engineering work items.
@@ -67,7 +67,7 @@ Experience design applies internally too. Operating inside a restricted enterpri
 > *"Hannah, we couldn't have done this without you. I think you'll make a good PM."*  
 > Feedback from our most analytical developer at final team sync:)
 
-### 3. Practitioner Usability Study to v2 UX Backlog
+### 3. Practitioner Usability Study to v2 UX backlog
 Usability testing across unassisted prompting, structured JSON readability, score utility exposed three concrete workflow bottlenecks that shaped our prioritized v2 specs:
 
 | Practitioner Testing Finding | Prioritized v2 Design Spec |
@@ -85,7 +85,7 @@ An engineer on the team authored and owned a production hardening specification 
 * **Cross-regime reuse and reflexive auditability:** Map each control simultaneously to EU DORA and UK SS6/24 with a divergence report exposing intentional rulebook differences. Outputs remain strictly pre-decisional (humans own external assertions) while tamper-evident logs capture model versions, prompts, signoffs.
 * **Pilot evaluation bar:** Replaced arbitrary LLM accuracy targets with a gated historical shadow run requiring a **zero-miss rate** against completed historical audit findings alongside Second Line methodology signoff.
 
-## Takeaways & Next Steps
+## Takeaways & Next steps
 
 ### Lessons learned
 - Orchestration defines system truth. Ingestion chunking and token ceilings constrain agent outputs more than raw model capability.
@@ -98,3 +98,5 @@ An engineer on the team authored and owned a production hardening specification 
 - Stateful orchestration & coverage aware scoring- add object-level checkpointing and expose ingestion coverage metrics so partial runs can't emit false completeness signals.
 - Empirical score calibration- replace initial heuristic priority weights with weights calibrated against human reviewer signoffs and overrides.
 - Audit ledger before pilot- ship prompt/model version pinning and tamper evident signoff ledgers before executing gated zero-miss historical shadow run.
+
+![Project RADAR Microsoft Sponsored Poster - Hannah Yi](./_assets/copilot-poster.png)
