@@ -1,121 +1,100 @@
 ---
-title: "Regulatory gap review cut from 2 weeks to hours"
-description: "Led Microsoft capstone building fail closed compliance mapping across 400+ pages of EU DORA & UK SS6/24."
-role: "Technical Product & Project Manager"
+title: "Fail-Closed Agentic AI for Regulatory Compliance"
+description: "Led Microsoft capstone on EU DORA & UK SS6/24 (90% coverage, weeks to hours) and built its scoring layer.
 date: 2026-06-01
-stack: ["Azure DevOps", "Product Management", "Project Management", "Systems Thinking", "Copilot", "GRC"]
+stack: ["Azure Data Factory", "Azure AI Foundry", "Azure AI Search", "Copilot Studio", "Azure DevOps", "GRC"]
 liveUrl: "https://drive.google.com/file/d/1R8snGR0M1wHEIbQpzP1TNV-3hik3KVt7/view?usp=sharing"
 sourceUrl: "https://drive.google.com/file/d/1n8HwPXjtuUaAIGwOpHZ5nd9Rr32BbTVN/view?usp=sharing"
 ---
+> **Confidentiality Note:** Private internal security controls, organizational workflows, internal metrics are omitted under NDA. Regulatory analysis uses public EU DORA and UK SS6/24 records and project scope aligns with publicly cleared capstone documentation.
 
-Over a 6-month Microsoft-sponsored capstone I led a 5-member cross functional engineering team to automate first-pass regulatory gap assessment. The original brief framed compliance as "manual, slow, error prone," but primary EU and UK rulebooks showed speed was only half the problem: under direct financial supervision, an overconfident AI summary creates **internal false assurance**. We built a fail-closed, multi-agent Copilot mapping 400+ pages of EU DORA and UK SS6/24 text to internal security controls at 90% mapping coverage, shifting reviewer effort from parsing legal text to resolving actual gaps.
+### Summary
+In enterprise AI, you rarely design for one audience. Leading **Project RADAR** over six months, I operated at the intersection of three competing realities: executive compliance goals, practitioner trust, and engineering constraints.
 
-### What shipped
+The initial brief framed compliance as a throughput problem: automate slow, manual ticket creation. Primary research into EU and UK financial supervision exposed a sharper failure mode: under direct examiner oversight, an overconfident AI summary that misses one obligation creates internal false assurance. I redirected our product strategy toward a fail-closed agentic pipeline mapping 400+ pages of EU DORA and UK SS6/24 text to security controls at **90% mapping coverage**, projecting first-pass review drops from **1 to 2 weeks down to hours**.
 
-- **Multi-agent compliance Copilot** (Azure Data Factory, AI Foundry, AI Search, Copilot Studio) ingesting and mapping 400+ pages of regulatory text.
-- **Deterministic scoring engine** (BERTScore + cosine similarity) paired with a Risk/Priority model so every requirement-to-control match carries a reproducible triage signal.
-- **Practitioner usability study** validating unassisted prompting, JSON output readability, and score utility to define the v2 UX backlog.
-- **Production governance spec (v1.1)** defining a four-type obligation taxonomy, evidence expiry downgrades, reflexive audit logging, and a zero-miss pilot gate.
+### Ownership & Impact
 
-**Result:** Projected reduction in first-pass review from **1–2 weeks to hours** at **90% mapping coverage**. Presenting as team lead to **50+ Microsoft cybersecurity and AI professionals** secured a request to extend the Copilot to additional internal control domains.
+### What I Owned and Delivered
+- **Product strategy and Reframing:** Shifted roadmap objectives from raw ticket volume to defensible gap surfacing after regulatory analysis and practitioner testing, driving 90% requirement-to-control coverage across 400+ pages of public rulebooks.
+- **Hands-on technical build (Scoring Engine):** Researched and implemented the deterministic scoring layer (`BERTScore` and cosine similarity) and decoupled Risk/Priority model to replace subjective LLM rationales with reproducible triage signals.
+- **Agile delivery and Team protection:** Ran weekly sprints and backlog prioritization in Azure DevOps alongside weekly standups with our Microsoft senior manager sponsor, absorbing coordination and access friction and cutting lower-priority chat features to fund an automated ingestion pipeline.
+- **Usability research and Executive buy-in:** Led practitioner usability studies to scope v2 UX backlog and presented as team lead to 50+ Microsoft cybersecurity and AI professionals, validating shift from legal parsing to risk resolution and securing request to extend to additional control domains.
 
----
+### What My Engineering Teammates Owned
+- **Four-stage Azure pipeline:** Full engineering build across Azure Data Factory, Azure AI Foundry, Azure AI Search, Copilot Studio, Azure DevOps work-item automation, dual-view Power BI dashboards.
+- **Production hardening specification:** Authored and owned enterprise production governance spec which I reviewed from a product workflow and GRC governance lens.
+  
 
-## Overview
+## Regulatory reality: Why standard RAG fails
 
-**Setup:** 6-month Microsoft-sponsored UW Information School capstone (Jan–Jun 2026), followed by a standalone production architecture spec (Jul–Aug 2026).
-**Baseline:** Established frameworks (SOC 2, ISO 27001, NIST) ship with vendor crosswalks. New supervisory regimes ship with none. Compliance teams reconstruct control-to-rule linkages from scratch each cycle—a map that decays the moment either side changes.
-**Constraints:**
-- **Pre-GA prototyping environment:** Intermittent access and platform instability required continuous scope triage.
-- **Platform ceilings:** Long-form regulatory PDFs exceeded native token and customization limits inside Copilot Studio and Azure AI Foundry.
-- **Confidentiality:** Proprietary internal security standards, workflows, and org metrics are omitted; regulatory framing uses public EU and UK records.
+Established frameworks (SOC 2/ISO 27001/NIST) ship with mature crosswalks. New direct-supervision regimes ship with none, forcing compliance teams to rebuild control-to-rule linkages from scratch every cycle as static maps decay.
 
-## Challenge
+* **EU DORA (active Nov 2025):** Places 19 designated Critical Third-Party Providers (CTPPs) under direct oversight by Joint Examination Teams carrying fines up to 1% of average daily worldwide turnover per breach day.
+* **UK CTP regime (SS6/24):** Designations trigger strict 90-day clock for interim self-assessment (timeline publicly activated July 2026, weeks after capstone completion).
+* **Coordinated supervisors, Divergent texts:** Jan 2026 EU and UK Memorandum of Understanding enables shared oversight across rulebooks intentionally kept nonidentical, including divergent incident definitions.
 
-Direct oversight of hyperscale cloud providers turns compliance from periodic attestation into live inspection:
+Public UK regulatory guidance explicitly invalidates checkbox RAG shortcuts:
+1. Certifications prove nothing alone. ISO 27001 does not close systemic-risk obligations without direct inspection.
+2. Anti-checkbox by design. Regulators declined to prescribe a fixed self-assessment template.
+3. No shared-responsibility escape hatch. Pointing to customer responsibility can't close provider-level systemic-risk gaps.
 
-- **EU DORA (active since Nov 2025):** Direct oversight by Joint Examination Teams for 19 designated Critical Third-Party Providers, carrying fines up to 1% of average daily worldwide turnover per day of breach.
-- **UK Critical Third Parties regime (SS6/24):** Designations start a strict 90-day clock for an interim self-assessment.
-- **Coordinated supervisors, divergent texts:** January 2026 EU–UK memorandum of understanding enables shared oversight across rulebooks regulators deliberately kept nonidentical (divergent incident definitions).
-
-UK regulators also explicitly ruled out standard RAG-chatbot shortcut:
-1. **Certifications prove nothing alone.** ISO 27001 does not close systemic-risk obligations without direct inspection.
-2. **Anti-checkbox by design.** Regulators refused to prescribe a self-assessment template.
-3. **No shared-responsibility escape hatch.** Pointing to "customer responsibility" cannot close a systemic-risk gap.
-
-An LLM returning a high confidence score and a green check hides uncovered obligations until an examiner finds them.
+When I observed compliance practitioners testing early prototypes, they never browsed full mappings. They asked one question: **"What's the gap and how do we address it?"**
 
 ## Approach
 
-### 1. Product & Delivery Execution
+### 1. Deterministic scoring engine
+Subjective LLM justifications can't survive audit scrutiny. I researched and co-built a reproducible scoring layer combining **BERTScore** (contextual token alignment) and **cosine similarity** (embedding proximity) for every requirement-to-control match.
 
-Leading a 5-member engineering team inside volatile Pre-GA environment meant managing technical risk every week:
+Semantic similarity doesn't prove legal entailment: two clauses can score high on similarity while expressing opposite legal duties (mandate vs. exemption). To prevent false assurance we decoupled scoring into three signals:
+* **Confidence Score:** Alignment strength (`BERTScore` and cosine similarity).
+* **Risk Score:** Severity of uncovered regulatory obligation.
+* **Priority Score:** `f(Risk, Confidence)` to rank human review queue.
 
-- **Cadence & alignment:** Ran weekly Agile sprints and backlog prioritization in **Azure DevOps**, paired with weekly client standups with **Microsoft senior manager** to recalibrate scope against actual velocity and clear environment blockers.
-- **Explicit trade-offs:** When native token limits forced brittle manual chunking, I cut secondary UX scope (like in-chat search) and reallocated sprint capacity to build an automated **Azure Data Factory** ingestion pipeline—trading short term polish for repeatable processing across regulation PDFs.
-- **Problem reframing:** Pushed team beyond initial "automate tickets" brief after primary regulatory research showed that *defensible gap surfacing*, not ticket volume was what compliance leaders actually needed.
+Confidence only orders human review so clear matches clear fast and ambiguous ones receive scrutiny; it never auto-approves compliance. Every requirement holds 1/4 explicit states (**covered/partially covered/not covered/not determined**), keeping weak or unmapped clauses visibly flagged than dropped.
 
-### 2. Shipped Architecture & Scoring
-1. **Azure Data Factory**: automated ingestion, document normalization, and scalable chunking across 400+ pages of EU DORA and UK SS6/24 PDFs.
-2. **Azure AI Foundry**: obligation extraction and structured reasoning.
-3. **Azure AI Search**: semantic/ontology mapping, multi-signal scoring, gap reporting.
-4. **Copilot Studio**: conversational interface and remediation task generation.
+### 2. Delivery Tradeoffs and Team experience
+Experience design applies internally too. Operating inside a restricted enterprise prototyping sandbox meant evolving platform limits and access delays repeatedly threatened sprint velocity. I treated engineering focus as a system to protect:
+* **Scope tradeoff:** When native conversational token limits broke manual uploads of 400+ page PDFs, I cut lower-priority chat UX features so engineers had sprint capacity to ship an automated Azure Data Factory ingestion pipeline.
+* **Absorbing overhead:** I owned sponsor escalations, meeting cadence and access unblocking so each team member had clear alignment on purpose and uninterrupted room to execute.
 
-![4-stage Azure pipeline diagram showing automated Azure DevOps Integration](./_assets/copilot-poster.png)
+** Four stage pipeline engineering team shipped:**
+1. **Ingest (`Azure Data Factory`):** Automated document ingestion, normalization, chunking across dense regulatory PDFs.
+2. **Map and Score (`Azure AI Foundry` + `Azure AI Search`):** Obligation extraction, semantic/ontology mapping, multi-signal gap scoring.
+3. **Remediate (`Copilot Studio` + `Azure DevOps`):** Conversational run triggers and automated creation of prioritized, traceable engineering work items.
+4. **Report (`Power BI`):** Dual-view reporting separating an executive compliance readiness summary from engineering remediation tracker.
 
-**Why BERTScore + cosine similarity and limitations:**
-Subjective LLM justifications do not survive audit scrutiny. I researched and built a reproducible scoring layer combining **BERTScore** (contextual token alignment) and **cosine similarity** (embedding proximity) for every requirement-to-control match.
+> *"Hannah, we couldn't have done this without you. I think you'll make a good PM."*  
+> Feedback from our most analytical developer at final team sync:)
 
-Semantic similarity does not prove legal entailment—two clauses can score high on similarity while stating opposite duties (like mandate vs. exemption). Because of that limit we decoupled scoring into three signals:
+### 3. Practitioner Usability Study to v2 UX Backlog
+Usability testing across unassisted prompting, structured JSON readability, score utility exposed three concrete workflow bottlenecks that shaped our prioritized v2 specs:
 
-1. **Confidence Score:** Alignment strength (BERTScore + cosine similarity).
-2. **Risk Score:** Degree of uncovered regulatory obligation.
-3. **Priority Score = *f*(Risk, Confidence):** Review order.
+| Practitioner Testing Finding | Prioritized v2 Design Spec |
+| :--- | :--- |
+| **Cold-start phrasing friction:** Users triggered runs on their first message but hesitated over prompt structure. | Guided starter prompts to remove onboarding friction. |
+| **Bottom-up control owner workflows:** Extraction earned higher trust than manual baselines, but control owners think from controls to laws. | Reverse lookup view (`Internal Control` to `Applicable Regulations`) for control owners. |
+| **Gap-first review behavior:** Reviewers bypassed full mappings and immediately asked for deltas. | Run-level score distributions and cycle-over-cycle diffing to surface new or drifting gaps. |
 
-Confidence **only** sorts the human queue so clear matches clear fast and ambiguous ones get time; it never auto-approves compliance. Every requirement holds one state: `covered`, `partially covered` (delta), `not covered` (assigned owner) or `not determined` (queued). Unmapped or weak clauses stay visibly flagged rather than dropped.
+### 4. Production readiness review (Collaborating with Engineering)
+An engineer on the team authored and owned a production hardening specification detailing the structural controls required to move RADAR from prototype to audit-defensible enterprise deployment. I reviewed the spec from a product, reviewer workflow and GRC lens to validate alignment with operational reality:
 
-**Practitioner validation → scoped v2 UX specs:**
-Usability testing against three research questions (unassisted prompting, JSON readability, score utility) exposed concrete workflow gaps that shaped prioritized next design specs:
-
-<!-- Visual: User Testing & Validation matrix mapping findings to planned v2 UX specifications -->
-
-| Testing Finding | Planned Design Spec (v2) |
-| --- | --- |
-| **Chat is learnable:** Users triggered runs within their first messages though phrasing caused hesitation. | **Starter prompts** to remove cold start onboarding friction. |
-| **Extraction trusted over mapping** and beat manual baselines. | **Reverse lookup** (internal standard → regulations view) for control owners. |
-| **Reviewers skip straight to gaps** (*"What's the gap?"* not *"Show the mapping"*). | **Aggregate score distributions** across full runs and run diffing to surface changes between cycles. |
-
-### 3. Production Hardening Spec
-
-After our demo feedback session, engineers and I documented the four structural controls required to move from a working prototype to an audit defensible production system:
-
-- **Extraction completeness controls:** A wrong mapping gets queued and caught, an obligation never extracted is invisible to every downstream check. Every article and paragraph must reconcile to an obligation unit or explicit, reviewed "no obligation" disposition, versioned so rulebook amendments invalidate stale determinations.
-- **Temporal fail-closed logic:** Every evidence artifact carries a validity window (days for config exports, annual for policies). Expiry automatically downgrades status to `not determined (evidence stale)` rather than letting dashboards stay green behind ignored alerts.
-- **Four-type obligation taxonomy:** Technical controls cover only one slice of supervisory law. Obligations split into **Control** (encryption, logging), **Process/Organizational** (playbook exercises, governance reviews), **Conduct/Cooperation** (UK Fundamental Rule 6 openness) and **Contractual** (DORA Art. 30 and nth party clauses) each routing to its proper owner and proof type.
-- **Cross-regime reuse & reflexive auditability:** One internal control maps simultaneously to EU DORA and UK SS6/24 with a divergence report exposing intentional rulebook differences. Output stays strictly predecisional (humans own external assertions) while tamper evident logs record model versions, prompts, reviewer signoffs so the tool can survive its own audit.
-
-## Results & Impact
-
-- **Workflow compression:** Automated first pass gap assessment across **400+ pages** of EU DORA and UK SS6/24 at **90% requirement-to-control mapping coverage** (with unmatched/ambiguous clauses explicitly surfaced as gaps or `not determined`), projecting a drop from **1–2 weeks of manual review to hours**.
-- **Executive & peer validation:** Presented as team lead to **50+ Microsoft cybersecurity and AI professionals**. Stakeholders confirmed the tool shifts effort from *processing* regulations to *interpreting* and requested extending it to additional internal control domains.
-- **Real world timeline proof:** Weeks after project (July 10 2026) HM Treasury designated four hyperscalers under the UK CTP regime triggering exact 90 day self assessment clock this system was engineered to absorb.
-- **Pilot bar defined:** Replaced arbitrary accuracy targets with a gated shadow run pilot against a completed historical review cycle requiring **zero map miss rate** (every historical finding must have been extracted and not falsely marked covered) and Second Line methodology signoff.
+* **Extraction completeness controls:** wrong mapping gets queued and caught, an unextracted obligation is invisible downstream. Every article and paragraph must reconcile to an obligation unit or explicitly reviewed "no obligation" disposition, versioned so rulebook amendments invalidate stale determinations.
+* **Temporal fail-closed logic:** Evidence artifacts carry validity windows (days for config exports, annual for policies). Expiry automatically downgrades status to `Not Determined` rather than leaving dashboards green behind ignored alerts.
+* **Four-type obligation taxonomy:** Technical controls cover only one slice of supervisory law. Obligations split into **Control** (encryption, logging), **Process/Organizational** (playbook exercises, governance reviews), **Conduct/Cooperation** (UK Fundamental Rule 6 openness) and **Contractual** (DORA Art. 30 and nth-party clauses), routing each to its proper owner and proof type.
+* **Cross-regime reuse and reflexive auditability:** Map each control simultaneously to EU DORA and UK SS6/24 with a divergence report exposing intentional rulebook differences. Outputs remain strictly pre-decisional (humans own external assertions) while tamper-evident logs capture model versions, prompts, signoffs.
+* **Pilot evaluation bar:** Replaced arbitrary LLM accuracy targets with a gated historical shadow run requiring a **zero-miss rate** against completed historical audit findings alongside Second Line methodology signoff.
 
 ## Takeaways & Next Steps
 
 ### Lessons learned
+- Orchestration defines system truth. Ingestion chunking and token ceilings constrain agent outputs more than raw model capability.
+- Recall beats precision in regulated domains. False positive cost reviewer minutes, missed obligations trigger examiner findings.
+- Compliance maps prevent assessment decay but double as adversary target lists and discoverable artifacts. Governance, strict access control and legal review must come before piloting.
 
-- Orchestration defines system truth. Execution cutoffs and token limits bound agent outputs by pipeline constraints not data availability.
-- Precision catches false alarms, recall catches missed obligations and only missed obligations trigger regulatory findings.
-- Live compliance maps prevent assessment decay but double as adversary target lists and discoverable artifacts. Lock down governance, access, legal review before piloting.
 
+### Recommended next steps
 
-### Next steps
-
-- Stateful orchestration & coverage aware scoring- add object level checkpointing and expose processing coverage so partial runs can't emit false completeness signals.
-- Empirical score calibration- replace heuristic priority weights with weights calibrated against human reviewer signoffs and overrides.
-- Audit layer before pilot- ship version pinning and tamper evident signoff ledgers prior to running gated zero-miss historical shadow run.
-
----
-
-*Scope note: Regulatory facts, designation dates, statutory provisions reflect public records current as of August 2026. Organization-specific internal standards, tooling internals, compliance figures are withheld under confidentiality obligations.*
+- Stateful orchestration & coverage aware scoring- add object-level checkpointing and expose ingestion coverage metrics so partial runs can't emit false completeness signals.
+- Empirical score calibration- replace initial heuristic priority weights with weights calibrated against human reviewer signoffs and overrides.
+- Audit ledger before pilot- ship prompt/model version pinning and tamper evident signoff ledgers before executing gated zero-miss historical shadow run.
