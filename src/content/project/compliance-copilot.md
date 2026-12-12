@@ -1,6 +1,7 @@
 ---
 title: "Fail-Closed Agentic AI for Regulatory Compliance"
 description: "Led Microsoft capstone on EU DORA & UK SS6/24 (90% coverage, weeks to hours) and built its scoring layer."
+role: "Technical Product & Project Manager"
 date: 2026-06-01
 stack: ["Azure Data Factory", "Azure AI Foundry", "Azure AI Search", "Copilot Studio", "Azure DevOps", "GRC"]
 liveUrl: "https://drive.google.com/file/d/1R8snGR0M1wHEIbQpzP1TNV-3hik3KVt7/view?usp=sharing"
