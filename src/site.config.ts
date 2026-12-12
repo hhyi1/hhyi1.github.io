@@ -17,7 +17,7 @@ export const siteConfig: SiteConfig = {
 	lang: "en-US",
 	ogLocale: "en_US",
 	sortPostsByUpdatedDate: false,
-	title: "Hannah Yi",
+	title: "HANNAH YI",
 	hideThemeCredit: false,
 	profile: {
 		name: "Hannah Yi",
